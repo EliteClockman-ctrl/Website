@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8">
+    <title>0.6.0 Released! &middot; CharaZ Launcher</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#78ffc8">
+    <meta name="theme-color" content="#101a28">
+    <link rel="stylesheet" type="text/css" href="/assets/css/uikit.charaz.min.css">
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Droid+Sans">
+    <link rel="stylesheet" type="text/css" href="/assets/css/bxslider/jquery.bxslider.css">
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="/assets/js/uikit.min.js"></script>
+    <script src="/assets/js/bxslider/jquery.bxslider.min.js"></script>
+    <style>
+        iframe {
+            background-color: transparent;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+<div class="uk-navbar uk-navbar-attached">
+    <div class="uk-container uk-container-center uk-margin-top uk-margin-bottom">
+        <a href="/" class="uk-navbar-brand">
+            <img src="/images/infinity32.png" alt="CharaZ logo" class="uk-float-left">
+            <h1 class="top-bar uk-float-left uk-margin-top-remove uk-margin-bottom-remove uk-margin-left">CharaZ<small class="uk-h2 uk-margin-left">Manage Minecraft instances with ease</small></h1>
+        </a>
+    </div>
+</div>
+    <div class="uk-container uk-container-center uk-margin-top">
+        <div data-uk-grid-margin class="uk-grid">
+            <div class="uk-width-medium-1-4 uk-hidden-small">
+    <ul data-uk-scrollspy-nav="{closest:'li', smoothscroll:true}" class="uk-nav uk-nav-side">
+        <li class="uk-nav-header">Home</li>
+        <li><a href="/">Overview</a></li>
+        <li><a href="/#Features">Features</a></li>
+        <li><a href="/#Screenshots">Screenshots</a></li>
+        <li><a href="/#Download">Download &amp; Install</a></li>
+        <li><a href="/#Source">Source Code</a></li>
+        <li><a href="http://www.patreon.com/charaz">Support us on Patreon</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Discord server</a></li>
+        <li><a href="/#Branding">Brand guidelines</a></li>
+
+        <li class="uk-nav-header">Blog</li>
+        <li><a href="/posts.html">Recent posts</a></li>
+        <li style="list-style: none; display: inline">
+            <ul class="uk-nav-sub">
+                
+                    <li><a href="/posts/0-7-0-update.html">0.7.0 - The forever develop release</a></li>
+
+                
+                    <li><a href="/posts/index.html">Posts</a></li>
+
+                
+                    <li><a href="/posts/0-6-16-update.html">0.6.16 - The Modpack Apocalypse</a></li>
+
+                
+                    <li><a href="/posts/microsoft-migration.html">Migration to Microsoft account is required</a></li>
+
+                
+                    <li><a href="/posts/log4j-remote-execution.html">IMPORTANT MESSAGE - Security vulnerability in Minecraft</a></li>
+
+                
+            </ul>
+        </li>
+
+        <li class="uk-nav-header">External links</li>
+        <li><a href="https://github.com/CharaZ/Launcher/wiki/FAQ" target="_blank">FAQ on Github</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Voice/Chat on Discord</a></li>
+        <li><a href="https://github.com/CharaZ/Launcher/issues" target="_blank">Bug Tracker</a></li>
+        <li><a href="https://teamcity.charaz.org/?guest=1" target="_blank">CI Server</a></li>
+        <li><a href="https://www.reddit.com/r/CharaZ/" target="_blank">CharaZ subreddit</a></li>
+    </ul>
+</div>
+
+                <div class="uk-width-medium-3-4">
+                    
+
+        
+
+        <h2 class="heading-margin-top">0.6.0 Released!</h2>
+
+        <p class="uk-article-meta">Posted by peterix on Dec 31, 2017</p>
+
+        <div class="uk-margin-top">
+            <p>Well, this took a while.</p>
+<p>I&rsquo;ll just let the changelog speak for itself.</p>
+<p>When it comes to the future of CharaZ, it is practically set in stone for the next few months. Minecraft 1.13 is coming, along with some big change in Forge and modding in general. For that, CharaZ will have to adapt.</p>
+<p>Part of that will be documenting the current instance and metadata formats, further streamlining of those formats and then improvements necessary to fully support anything and everything that comes along.</p>
+<p>The big idea and bug pile still lives <a href="https://workflowy.com/s/2EyDMcp7CU">on workflowy</a>. So if you just want to follow development, or want to help with something, it&rsquo;s the place to look.</p>
+<p>2018 will be a very interesting year for Minecraft.</p>
+<p>So, happy New Year everyone, let the madness begin!</p>
+<h3 id="changelog">Changelog</h3>
+<h4 id="new-or-changed-features">New or changed features</h4>
+<ul>
+<li>
+<p>Contact with Mojang, Forge and LiteLoader servers is no longer handled by CharaZ, but a metadata server. Instead of generating and storing the files at the point of installation, they are updated hourly on the server and can be fixed when something goes wrong.</p>
+<p>This goes along with some changes to the instance format and to the metadata format.</p>
+<p>Instead of including the metadata JSON files directly in the instances, the instances now contain a new <code>mmc-pack.json</code> file that specifies versions to be used.</p>
+<p>The metadata can be found at <a href="https://v1.meta.charaz.org">v1.meta.charaz.org</a>, the <a href="https://meta.charaz.org">meta.charaz.org</a> endpoint that was used during development will be replaced by documentation.</p>
+<p>This should be a much more reliable solution going forward, because it allows fixing issues without releasing new versions of CharaZ or reinstalling Forge/LiteLoader/others.</p>
+</li>
+<li>
+<p>Tracking of FTB launcher instances has been replaced with direct import of Curse modpacks.</p>
+<p>You can import the modpack zip files from CurseForge and FTB:</p>
+<ul>
+<li>Get the zip, for example from <a href="https://www.feed-the-beast.com/projects/ftb-retro-ssp/files/2219693">here</a>.</li>
+<li>Drag &amp; Drop it on top of the main window, or select it in the new instance dialog.</li>
+<li>Let the magic happen.</li>
+</ul>
+<p>If you need help moving over your old instances or worlds from the FTB launcher, stop by in the CharaZ discord server.</p>
+<p>The Curse import functionality is there thanks to the work <a href="https://twitter.com/driesk007">@Dries007</a> and <a href="https://twitter.com/NikkyAI">@NikkiAI</a> have done on <a href="https://cursemeta.dries007.net/">CurseMeta</a>.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1314">GH-1314</a>: CharaZ now allows replacing the main jar in an instance without having to mod the Mojang jars.</p>
+<p>This goes along with changing the wording of the jar mod button to make it clear that it adds files to the main Minecraft jar instead of installing mod files with the <code>.jar</code> extension.</p>
+</li>
+<li>
+<p>Because the current instance format can now handle replacing the main jar, Legacy format instances are no longer directly supported.</p>
+<p>Instead of launching, you will be prompted to convert them to the current instance format.
+If the automated process fails, stop by in the CharaZ discord server and ask for help.</p>
+</li>
+<li>
+<p>Main window UI has been changed for increased clarity.</p>
+<p>Many people had issues finding the settings and instead ended up using the per-instance overrides. The main toolbar now has labels and the per-instance overrides have been deemphasized by removing the direct path to them from the main window. In general, it should be easier to find the right settings menu without getting things completely wrong on the first try.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1997">GH-1997</a>: CharaZ now supports Java 9.</p>
+<p>This does not mean that the current mod loaders and mods do, but you can run Vanilla Minecraft with Java 9 now.</p>
+<p>However, Java 9 will come up last in the lists when multiple versions are installed and its use is strongly discouraged.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2026">GH-2026</a>: You can launch Minecraft 1.13 snapshots - and hopefully also 1.13 once it is released.</p>
+<p>The bare minimum of changes needed for 1.13 to launch has been done.</p>
+<p>This does not mean support for modded 1.13!</p>
+<p>It is not yet clear what it will even look like and what exactly will be needed for Forge to be able to install properly.</p>
+</li>
+<li>
+<p>Bundled Qt libraries have been updated to version 5.6.3 on macOS and Windows</p>
+<p>This means less issues with SSL encryption on macOS and better support for HiDPI/retina displays, along with many bug fixes.
+The workarounds for SSL problems on macOS have been removed thanks to this.</p>
+</li>
+<li>
+<p>Linux builds were moved to a newer version of Ubuntu (14.04)</p>
+<p>This means better support on newer distribution releases, and dropping support for older distributions.</p>
+</li>
+<li>
+<p>Bundled OpenSSL library on Windows no longer requires Visual Studio runtime libraries.</p>
+<p>This should avoid issues with missing runtime libraries.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1855">GH-1855</a>: The instance window now has an offline launch button.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1886">GH-1886</a>: UI now clarifies that CharaZ proxy settings do not apply to the game.</p>
+</li>
+<li>
+<p>It is now possible to package CharaZ on linux without hacks.</p>
+<p>The build system has a concept of &lsquo;install layouts&rsquo;. Example Arch linux package that uses this (charaz-git) is <a href="https://aur.archlinux.org/packages/charaz-git">available in the AUR</a>.</p>
+</li>
+<li>
+<p>Wrapper commands now support arguments.</p>
+<p>Previously, they would be treated as a single command &ndash; spaces and all.</p>
+</li>
+<li>
+<p>UI elements that set maximum JVM memory are now limited to the amount of system memory present.</p>
+<p>Before, they were hardcoded.</p>
+<p>This is to accommodate the needs of some new mods for ancient Minecraft versions that do not work well with the applet wrapper.</p>
+</li>
+<li>
+<p>On instance launch, the used GPU and graphics driver are reported - but only on linux.</p>
+<p>Other platforms will hopefully get this in the future.</p>
+</li>
+<li>
+<p>There are some under the hood improvements for ancient Minecraft versions and versions not provided by Mojang.</p>
+<pre><code>- The `haspaid` parameter is set for the applet wrapper.
+- CharaZ will prefer to use `.minecraft` instead of `minecraft` folder inside the instances now.
+- There is some preliminary support for classic multiplayer - see [this workflowy list](https://workflowy.com/s/2EyDMcp7CU#/1cbfc198cf28) for details.
+- A new `noapplet` trait has been added to allow running legacy Minecraft versions without the applet wrapper.
+</code></pre>
+</li>
+<li>
+<p>Mods without changed metadata (Example Mod) are now listed under their filename instead.</p>
+</li>
+<li>
+<p>Tweaker list in metadata now overrides the order of already present tweakers.</p>
+<p>This allows running <a href="http://www.vivecraft.org/">Vivecraft</a>. Official support will hopefully follow.</p>
+</li>
+<li>
+<p>Instance icons can now be in the SVG format. Also, aspect ratio of SVG icons is now preserved in the instance toolbar.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1082">GH-1082</a>: It is now possible to disable and enable version components (packages) similarly to mods.</p>
+</li>
+<li>
+<p>A new material design / flat icon theme has been added.</p>
+</li>
+<li>
+<p>When changing instance component versions, the present version is selected first.</p>
+</li>
+</ul>
+<h4 id="bugfixes">Bugfixes</h4>
+<ul>
+<li>
+<p>paste.ee upload now works again.</p>
+<p>CharaZ now uses its new API. If you used a custom API key before, you will need to generate a new one.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1873">GH-1873</a>, <a href="https://github.com/CharaZ/Launcher/issues/1873">GH-1873</a>, <a href="https://github.com/CharaZ/Launcher/issues/1875">GH-1875</a> : The main window can now be closed regardless of running instances and running instances directly will not create a main window.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1854">GH-1854</a>: CharaZ should no longer crash when the instance is closed while the kill confirmation dialog is open.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1956">GH-1956</a>: Launch will abort sooner when important files are missing.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1874">GH-1874</a>: Instance launching and updating CharaZ are now mutually exclusive.</p>
+<p>It was possible to do both at the same time, with undefined results.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1864">GH-1864</a>: imgur album creation now works again.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1876">GH-1876</a>: Various included libraries have been changed to satisfy their license terms.</p>
+<p>Namely:</p>
+<ul>
+<li>pack200 (GPL with classpath exception, now a shared library)</li>
+<li>iconfix (LGPL, now a shared library)</li>
+<li>quazip (LGPL, now a shared library)</li>
+<li>ColumnResizer (replaced with a BSD-3 version).</li>
+</ul>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1882">GH-1882</a>: Update dialog will now save its location and size.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1885">GH-1885</a>: CharaZ will now correctly download zero-byte files.</p>
+<p>No content does not equal no file and a presence of a file can mean the difference between something working or not.</p>
+</li>
+<li>
+<p>When importing modpacks, file permissions from the pack archive will no longer be preserved.</p>
+<p>The archives are sometimes broken and have invalid permissions, especially when coming from sources other than CharaZ.</p>
+</li>
+<li>
+<p>Instance export filter has been fixed.</p>
+<p>The filtering logic was picking and ignoring incorrect files under some conditions. Also, hidden files were ignored.</p>
+</li>
+<li>
+<p>Download progress bars are now less jumpy.</p>
+<p>Instead of tracking the total size of all downloads, each download gets a fixed share of the progress bar.
+In many cases, the size of files is unknown before a download starts. The change means that the total progress bar size cannot increase as new downloads start and file sizes are discovered.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1927">GH-1927</a>: fix crash bugs related to FML library downloads succeeding multiple times.</p>
+</li>
+<li>
+<p>Rare problems with error 201 during Mojang authentication have been fixed.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1971">GH-1971</a>: CharaZ will now no longer check path prefixes when importing instances.</p>
+<p>This has caused more issues than it solved. Now it will simply try to move the files instead of giving up early.</p>
+</li>
+<li>
+<p>Instance import and creation have been overhauled in general for increased reliability.</p>
+</li>
+<li>
+<p>Hardcoded link colors in various dialogs and dialog pages have been fixed and now should follow theme palettes.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1993">GH-1993</a>: Minimum and maximum JVM memory settings will now get swapped if set the wrong way.</p>
+<p>The values self-correct on both settings save and load now.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2050">GH-2050</a>: Fixed behavior of cancel buttons when browsing for paths.</p>
+<p>This affected various settings dialogs and pages, setting the paths to an invalid value when the dialogs were closed with the <code>Cancel</code> button.</p>
+</li>
+<li>
+<p>The checkboxes in the accounts settings page now have the correct appearance.</p>
+</li>
+<li>
+<p>CharaZ responds to account manipulation better.</p>
+<pre><code>- Setting and resetting default account will update the account list properly.
+- Removing the active account will now also reset it (previously, it would 'stay around').
+- The accounts model is no longer reset by every action.
+</code></pre>
+</li>
+<li>
+<p>When closing and reopening the instance window, the log settings are preserved.</p>
+</li>
+<li>
+<p>In the instance export dialog, the sorting order has been changed to go from <code>a</code> to <code>z</code>, not backwards.</p>
+</li>
+</ul>
+
+        </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="uk-text-center"><p>&copy; 2013-2026 CharaZ Contributors</p></div>
+        
+        <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b3245a2e07be4e07bf3464819e1870cf"}'></script>
+        
+    </body>
+</html>
+

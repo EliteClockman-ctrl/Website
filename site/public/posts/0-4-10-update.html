@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8">
+    <title>0.4.10 - Another wifi fix &middot; CharaZ Launcher</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#78ffc8">
+    <meta name="theme-color" content="#101a28">
+    <link rel="stylesheet" type="text/css" href="/assets/css/uikit.charaz.min.css">
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Droid+Sans">
+    <link rel="stylesheet" type="text/css" href="/assets/css/bxslider/jquery.bxslider.css">
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="/assets/js/uikit.min.js"></script>
+    <script src="/assets/js/bxslider/jquery.bxslider.min.js"></script>
+    <style>
+        iframe {
+            background-color: transparent;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+<div class="uk-navbar uk-navbar-attached">
+    <div class="uk-container uk-container-center uk-margin-top uk-margin-bottom">
+        <a href="/" class="uk-navbar-brand">
+            <img src="/images/infinity32.png" alt="CharaZ logo" class="uk-float-left">
+            <h1 class="top-bar uk-float-left uk-margin-top-remove uk-margin-bottom-remove uk-margin-left">CharaZ<small class="uk-h2 uk-margin-left">Manage Minecraft instances with ease</small></h1>
+        </a>
+    </div>
+</div>
+    <div class="uk-container uk-container-center uk-margin-top">
+        <div data-uk-grid-margin class="uk-grid">
+            <div class="uk-width-medium-1-4 uk-hidden-small">
+    <ul data-uk-scrollspy-nav="{closest:'li', smoothscroll:true}" class="uk-nav uk-nav-side">
+        <li class="uk-nav-header">Home</li>
+        <li><a href="/">Overview</a></li>
+        <li><a href="/#Features">Features</a></li>
+        <li><a href="/#Screenshots">Screenshots</a></li>
+        <li><a href="/#Download">Download &amp; Install</a></li>
+        <li><a href="/#Source">Source Code</a></li>
+        <li><a href="http://www.patreon.com/charaz">Support us on Patreon</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Discord server</a></li>
+        <li><a href="/#Branding">Brand guidelines</a></li>
+
+        <li class="uk-nav-header">Blog</li>
+        <li><a href="/posts.html">Recent posts</a></li>
+        <li style="list-style: none; display: inline">
+            <ul class="uk-nav-sub">
+                
+                    <li><a href="/posts/0-7-0-update.html">0.7.0 - The forever develop release</a></li>
+
+                
+                    <li><a href="/posts/index.html">Posts</a></li>
+
+                
+                    <li><a href="/posts/0-6-16-update.html">0.6.16 - The Modpack Apocalypse</a></li>
+
+                
+                    <li><a href="/posts/microsoft-migration.html">Migration to Microsoft account is required</a></li>
+
+                
+                    <li><a href="/posts/log4j-remote-execution.html">IMPORTANT MESSAGE - Security vulnerability in Minecraft</a></li>
+
+                
+            </ul>
+        </li>
+
+        <li class="uk-nav-header">External links</li>
+        <li><a href="https://github.com/CharaZ/Launcher/wiki/FAQ" target="_blank">FAQ on Github</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Voice/Chat on Discord</a></li>
+        <li><a href="https://github.com/CharaZ/Launcher/issues" target="_blank">Bug Tracker</a></li>
+        <li><a href="https://teamcity.charaz.org/?guest=1" target="_blank">CI Server</a></li>
+        <li><a href="https://www.reddit.com/r/CharaZ/" target="_blank">CharaZ subreddit</a></li>
+    </ul>
+</div>
+
+                <div class="uk-width-medium-3-4">
+                    
+
+        
+
+        <h2 class="heading-margin-top">0.4.10 - Another wifi fix</h2>
+
+        <p class="uk-article-meta">Posted by peterix on Jan 22, 2016</p>
+
+        <div class="uk-margin-top">
+            <p>0.4.9 ran into an another issue with network connections, the recently added bearer plugins causing huge network lag.</p>
+<h3 id="changelog">Changelog</h3>
+<ul>
+<li>
+<p>GH-1422: Huge ping spikes while using CharaZ</p>
+<p>Another day, another fix. The bearer plugins added in 0.4.9 didn&rsquo;t really help and we ran into more bugs.</p>
+<p>This time, the presence of the network bearer plugins caused a lot of network lag for people on wifi connections.</p>
+<p>Because this wasn&rsquo;t a problem on the previous version of Qt CharaZ used (5.4.2), I ended up reverting to that. This is a temporary solution until the Qt framework can be rebuilt and retested for every platform without this broken feature.</p>
+<p>The upstream bug is <a href="https://bugreports.qt.io/browse/QTBUG-40332">QTBUG-40332</a> and despite being closed, it is far from fixed.</p>
+</li>
+</ul>
+<p>Because of the reverted Qt version, OSX 10.7 <em>might</em> work again. If it does, please do tell, it would help with figuring out what went wrong there :)</p>
+<p><a href="https://github.com/CharaZ/Launcher/blob/7ca9f92343e2fb2a15d278b08f7244838e74a5d8/changelog.md">The full changelog is available on github.</a></p>
+<h2 id="the-future">The future</h2>
+<p>Considering the generally huge gaps between the last releases, the future of CharaZ should focus on:</p>
+<ul>
+<li>Work on things that <em>you</em>, the users, consider useful.</li>
+<li>Release soon.</li>
+<li>Release often.</li>
+<li>Integrating the existing code written for the previous big features in a sensible way.</li>
+</ul>
+<p>We are in the process of moving the existing suggestions from <a href="https://github.com/CharaZ/Launcher/labels/feature">github</a>, where they got really messy, to a <a href="https://workflowy.com/s/2EyDMcp7CU">much more manageable list on workflowy</a>.</p>
+<p>Once this is complete, we&rsquo;ll post a poll about what should be the focus of future releases. Feel free to review the list(s) and contact us on IRC, reddit, discord or through github issues!</p>
+<p><a href="https://twitter.com/peterixxx">@peterixxx</a> and <a href="https://twitter.com/02JanDal">@02JanDal</a></p>
+
+        </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="uk-text-center"><p>&copy; 2013-2026 CharaZ Contributors</p></div>
+        
+        <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b3245a2e07be4e07bf3464819e1870cf"}'></script>
+        
+    </body>
+</html>
+

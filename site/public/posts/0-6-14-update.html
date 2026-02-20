@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8">
+    <title>0.6.14 - Microsoft account refinement, Forge 1.17&#43; and other fixes &middot; CharaZ Launcher</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#78ffc8">
+    <meta name="theme-color" content="#101a28">
+    <link rel="stylesheet" type="text/css" href="/assets/css/uikit.charaz.min.css">
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Droid+Sans">
+    <link rel="stylesheet" type="text/css" href="/assets/css/bxslider/jquery.bxslider.css">
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="/assets/js/uikit.min.js"></script>
+    <script src="/assets/js/bxslider/jquery.bxslider.min.js"></script>
+    <style>
+        iframe {
+            background-color: transparent;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+<div class="uk-navbar uk-navbar-attached">
+    <div class="uk-container uk-container-center uk-margin-top uk-margin-bottom">
+        <a href="/" class="uk-navbar-brand">
+            <img src="/images/infinity32.png" alt="CharaZ logo" class="uk-float-left">
+            <h1 class="top-bar uk-float-left uk-margin-top-remove uk-margin-bottom-remove uk-margin-left">CharaZ<small class="uk-h2 uk-margin-left">Manage Minecraft instances with ease</small></h1>
+        </a>
+    </div>
+</div>
+    <div class="uk-container uk-container-center uk-margin-top">
+        <div data-uk-grid-margin class="uk-grid">
+            <div class="uk-width-medium-1-4 uk-hidden-small">
+    <ul data-uk-scrollspy-nav="{closest:'li', smoothscroll:true}" class="uk-nav uk-nav-side">
+        <li class="uk-nav-header">Home</li>
+        <li><a href="/">Overview</a></li>
+        <li><a href="/#Features">Features</a></li>
+        <li><a href="/#Screenshots">Screenshots</a></li>
+        <li><a href="/#Download">Download &amp; Install</a></li>
+        <li><a href="/#Source">Source Code</a></li>
+        <li><a href="http://www.patreon.com/charaz">Support us on Patreon</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Discord server</a></li>
+        <li><a href="/#Branding">Brand guidelines</a></li>
+
+        <li class="uk-nav-header">Blog</li>
+        <li><a href="/posts.html">Recent posts</a></li>
+        <li style="list-style: none; display: inline">
+            <ul class="uk-nav-sub">
+                
+                    <li><a href="/posts/0-7-0-update.html">0.7.0 - The forever develop release</a></li>
+
+                
+                    <li><a href="/posts/index.html">Posts</a></li>
+
+                
+                    <li><a href="/posts/0-6-16-update.html">0.6.16 - The Modpack Apocalypse</a></li>
+
+                
+                    <li><a href="/posts/microsoft-migration.html">Migration to Microsoft account is required</a></li>
+
+                
+                    <li><a href="/posts/log4j-remote-execution.html">IMPORTANT MESSAGE - Security vulnerability in Minecraft</a></li>
+
+                
+            </ul>
+        </li>
+
+        <li class="uk-nav-header">External links</li>
+        <li><a href="https://github.com/CharaZ/Launcher/wiki/FAQ" target="_blank">FAQ on Github</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Voice/Chat on Discord</a></li>
+        <li><a href="https://github.com/CharaZ/Launcher/issues" target="_blank">Bug Tracker</a></li>
+        <li><a href="https://teamcity.charaz.org/?guest=1" target="_blank">CI Server</a></li>
+        <li><a href="https://www.reddit.com/r/CharaZ/" target="_blank">CharaZ subreddit</a></li>
+    </ul>
+</div>
+
+                <div class="uk-width-medium-3-4">
+                    
+
+        
+
+        <h2 class="heading-margin-top">0.6.14 - Microsoft account refinement, Forge 1.17&#43; and other fixes</h2>
+
+        <p class="uk-article-meta">Posted by peterix on Dec 8, 2021</p>
+
+        <div class="uk-margin-top">
+            <p>This further refines Microsoft account support, along with small fixes related to modpack platforms and Java runtime detection.</p>
+<p>It&rsquo;s also been 10 years since the first release of CharaZ. All background cats are now ready to party!</p>
+<!-- raw HTML omitted -->
+<p>What comes next, in no particular order:</p>
+<ul>
+<li>Complete rework of Java runtime management. With the release of 1.18, the game now requires even more different versions of the JRE, and a solution is required.</li>
+<li>Switch release model from distinct development and stable builds to a stream of builds with some of them promoted to stable.</li>
+<li>Overhauling theming in general, ideally with a repository of themes <a href="https://www.myteamspeak.com/">like teamspeak has</a>.</li>
+<li>Deconstructing Forge installers and replacing them with something that doesn&rsquo;t randomly break and we can host ourselves.</li>
+<li>Investigation into gathering and providing mod metadata for all mods.</li>
+<li>Fixing skins in old releases, and telemetry blocking.</li>
+<li>&hellip; and others.</li>
+</ul>
+<h3 id="forge">Forge</h3>
+<ul>
+<li>Forge for 1.17.x and 1.18 has been enabled.
+It&rsquo;s still messy on the inside, which is something to address in the future.</li>
+</ul>
+<h3 id="microsoft-accounts">Microsoft accounts</h3>
+<p>The account system now refreshes accounts in the background while the application is running.</p>
+<ul>
+<li>GH-4071: Errors encountered while refreshing account tokens no longer always result in the tokens expiring:
+<ul>
+<li>Network errors encountered when refreshing the main account tokens result in the account being <strong>Offline</strong>.</li>
+<li><strong>Hard</strong> errors are produced by the main tokens becoming provably invalid.</li>
+<li>Errors encountered later are treated as <strong>Soft</strong> - they do make the account unusable, but still recoverable by trying again.</li>
+<li><strong>Soft</strong> errors are treated as <strong>Hard</strong> errors when adding the account initially.</li>
+</ul>
+</li>
+</ul>
+<p>In general, this should make CharaZ much more forgiving towards various temporary and non-fatal errors.</p>
+<ul>
+<li>GH-4217: Added support for GamePass accounts and Minecraft profile setup:
+<ul>
+<li>The new endpoint for logging in with Microsoft is now used (<code>/launcher/login</code>), enabling compatibility with GamePass.</li>
+<li>Game ownership is checked instead of only relying on Minecraft profile presence.</li>
+<li>Accounts can now be added even when they do not have a profile.</li>
+<li>The launcher should guide you through selecting a Minecraft name if you don&rsquo;t have one yet.</li>
+</ul>
+</li>
+</ul>
+<h3 id="modpack-platform-changes">Modpack platform changes</h3>
+<ul>
+<li>
+<p>GH-4055: CharaZ now tries to avoid downloading multiple files to the same path for FTB modpacks.</p>
+</li>
+<li>
+<p>Search as you type is now used for FTB.</p>
+</li>
+<li>
+<p>GH-4185: Version of the modpack is now included in the name of the instance by default.</p>
+</li>
+<li>
+<p>The modpack platform UIs now include text field clear buttons.</p>
+</li>
+</ul>
+<h3 id="other-changes">Other changes</h3>
+<ul>
+<li>
+<p>Adjusted warnings about Java runtime required for Minecraft 1.18 (it&rsquo;s not Java 16, it&rsquo;s Java 17).</p>
+</li>
+<li>
+<p>GH-3490: Instance sorting is now aware of numbers (and sorts 99 before 100).</p>
+</li>
+<li>
+<p>GH-4164: Reimplemented assigning instances to groups using drag &amp; drop.</p>
+</li>
+<li>
+<p>GH-1795: Added terminal launch option to use a specific Minecraft profile (in-game player name).</p>
+<p>Used like this:</p>
+<pre tabindex="0"><code>./CharaZ --launch 1.17.1 --profile CharaZTest --server mc.hypixel.net
+</code></pre></li>
+<li>
+<p>GH-4227: Fix crash related to invalid Forge mod metadata.</p>
+</li>
+<li>
+<p>GH-4200: Search for the <em>Eclipse Foundation</em> and <em>Adoptium</em> Java runtimes in the Windows Registry.</p>
+</li>
+<li>
+<p>Added shader packs page to instances.</p>
+</li>
+<li>
+<p>Removed Mojang services status information from the main window - the status is no longer provided by Mojang.</p>
+</li>
+<li>
+<p>It is now possible to turn off global tracking of play time.</p>
+</li>
+</ul>
+<h3 id="technical-changes">Technical changes</h3>
+<ul>
+<li>Debranding is mostly finished. You may see some changes in the logo being used in less places.</li>
+</ul>
+
+        </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="uk-text-center"><p>&copy; 2013-2026 CharaZ Contributors</p></div>
+        
+        <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b3245a2e07be4e07bf3464819e1870cf"}'></script>
+        
+    </body>
+</html>
+

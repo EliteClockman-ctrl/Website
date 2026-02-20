@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta name="generator" content="Hugo 0.155.3"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8">
+    <title>CharaZ Launcher</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#78ffc8">
+    <meta name="theme-color" content="#101a28">
+    <link rel="stylesheet" type="text/css" href="/assets/css/uikit.charaz.min.css">
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Droid+Sans">
+    <link rel="stylesheet" type="text/css" href="/assets/css/bxslider/jquery.bxslider.css">
+    <link rel="alternate" type="application/rss+xml" title="CharaZ Launcher" href="/rss.xml" />
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="/assets/js/uikit.min.js"></script>
+    <script src="/assets/js/bxslider/jquery.bxslider.min.js"></script>
+    <style>
+        iframe {
+            background-color: transparent;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+<div class="uk-navbar uk-navbar-attached">
+    <div class="uk-container uk-container-center uk-margin-top uk-margin-bottom">
+        <a href="/" class="uk-navbar-brand">
+            <img src="/images/infinity32.png" alt="CharaZ logo" class="uk-float-left">
+            <h1 class="top-bar uk-float-left uk-margin-top-remove uk-margin-bottom-remove uk-margin-left">CharaZ<small class="uk-h2 uk-margin-left">Manage Minecraft instances with ease</small></h1>
+        </a>
+    </div>
+</div>
+    <div class="uk-container uk-container-center uk-margin-top">
+        <div data-uk-grid-margin class="uk-grid">
+            <div class="uk-width-medium-1-4 uk-hidden-small">
+    <ul data-uk-scrollspy-nav="{closest:'li', smoothscroll:true}" class="uk-nav uk-nav-side">
+        <li class="uk-nav-header">Home</li>
+        <li><a href="/">Overview</a></li>
+        <li><a href="/#Features">Features</a></li>
+        <li><a href="/#Screenshots">Screenshots</a></li>
+        <li><a href="/#Download">Download &amp; Install</a></li>
+        <li><a href="/#Source">Source Code</a></li>
+        <li><a href="http://www.patreon.com/charaz">Support us on Patreon</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Discord server</a></li>
+        <li><a href="/#Branding">Brand guidelines</a></li>
+
+        <li class="uk-nav-header">Blog</li>
+        <li><a href="/posts.html">Recent posts</a></li>
+        <li style="list-style: none; display: inline">
+            <ul class="uk-nav-sub">
+                
+                    <li><a href="/posts/0-7-0-update.html">0.7.0 - The forever develop release</a></li>
+
+                
+                    <li><a href="/posts/index.html">Posts</a></li>
+
+                
+                    <li><a href="/posts/0-6-16-update.html">0.6.16 - The Modpack Apocalypse</a></li>
+
+                
+                    <li><a href="/posts/microsoft-migration.html">Migration to Microsoft account is required</a></li>
+
+                
+                    <li><a href="/posts/log4j-remote-execution.html">IMPORTANT MESSAGE - Security vulnerability in Minecraft</a></li>
+
+                
+            </ul>
+        </li>
+
+        <li class="uk-nav-header">External links</li>
+        <li><a href="https://github.com/CharaZ/Launcher/wiki/FAQ" target="_blank">FAQ on Github</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Voice/Chat on Discord</a></li>
+        <li><a href="https://github.com/CharaZ/Launcher/issues" target="_blank">Bug Tracker</a></li>
+        <li><a href="https://teamcity.charaz.org/?guest=1" target="_blank">CI Server</a></li>
+        <li><a href="https://www.reddit.com/r/CharaZ/" target="_blank">CharaZ subreddit</a></li>
+    </ul>
+</div>
+
+                <div class="uk-width-medium-3-4">
+                    
+
+<article class="uk-article launch-home">
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@400;600;700&display=swap");
+
+        .launch-home {
+            --bg: #f6fbf8;
+            --ink: #10201a;
+            --ink-soft: #34493f;
+            --surface: #ffffff;
+            --surface-strong: #e7f3ec;
+            --brand: #2f8f5b;
+            --brand-deep: #1f6b42;
+            --accent: #dca23c;
+            --border: #d2e6dc;
+            --shadow: 0 14px 32px rgba(20, 52, 37, 0.12);
+            font-family: "Sora", "Segoe UI", sans-serif;
+            font-size: 16.5px;
+            color: var(--ink);
+        }
+
+        .launch-home h1,
+        .launch-home h2,
+        .launch-home h3 {
+            font-family: "Space Grotesk", "Segoe UI", sans-serif;
+            letter-spacing: 0.01em;
+        }
+
+        .home-hero {
+            position: relative;
+            border-radius: 22px;
+            border: 1px solid var(--border);
+            background: radial-gradient(circle at 10% 14%, #fdf8ea 0%, var(--bg) 44%, #e4f1ea 100%);
+            box-shadow: var(--shadow);
+            padding: 26px;
+            overflow: hidden;
+        }
+
+        .home-hero::before {
+            content: "";
+            position: absolute;
+            inset: -30% -20% auto auto;
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(220, 162, 60, 0.28) 0%, rgba(220, 162, 60, 0) 72%);
+            pointer-events: none;
+        }
+
+        .hero-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+            background: rgba(255, 255, 255, 0.8);
+            color: var(--ink-soft);
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        .hero-title {
+            margin-top: 14px;
+            margin-bottom: 10px;
+            font-size: clamp(30px, 4vw, 44px);
+            line-height: 1.05;
+        }
+
+        .hero-lead {
+            margin: 0;
+            max-width: 56ch;
+            font-size: 18px;
+            color: var(--ink-soft);
+            line-height: 1.65;
+        }
+
+        .hero-actions {
+            margin-top: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .hero-btn {
+            border: 1px solid transparent;
+            border-radius: 12px;
+            padding: 10px 16px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+        }
+
+        .hero-btn-primary {
+            background: linear-gradient(145deg, var(--brand) 0%, var(--brand-deep) 100%);
+            color: #fff;
+            box-shadow: 0 10px 20px rgba(31, 107, 66, 0.25);
+        }
+
+        .hero-btn-secondary {
+            border-color: var(--border);
+            background: #fff;
+            color: var(--ink);
+        }
+
+        .hero-btn:hover {
+            transform: translateY(-1px);
+        }
+
+        .hero-stats {
+            margin-top: 24px;
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .hero-stat {
+            background: rgba(255, 255, 255, 0.78);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 11px 12px;
+        }
+
+        .hero-stat strong {
+            display: block;
+            font-size: 17px;
+            color: var(--ink);
+        }
+
+        .hero-stat span {
+            font-size: 12px;
+            color: var(--ink-soft);
+        }
+
+        .section-card {
+            margin-top: 18px;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            background: var(--surface);
+            box-shadow: 0 10px 20px rgba(16, 40, 27, 0.08);
+            padding: 22px;
+        }
+
+        .section-title {
+            margin: 0;
+            font-size: clamp(24px, 3vw, 32px);
+        }
+
+        .section-lead {
+            margin-top: 8px;
+            font-size: 17px;
+            color: var(--ink-soft);
+            line-height: 1.65;
+        }
+
+        .feature-grid {
+            margin-top: 16px;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .feature {
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            background: linear-gradient(160deg, #ffffff 0%, #f4faf6 100%);
+            padding: 14px;
+        }
+
+        .feature h3 {
+            margin: 0 0 8px 0;
+            font-size: 18px;
+        }
+
+        .feature p {
+            margin: 0;
+            color: var(--ink-soft);
+            line-height: 1.55;
+            font-size: 15px;
+        }
+
+        .gallery-grid {
+            margin-top: 16px;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .shot {
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            background: #fff;
+        }
+
+        .shot img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        .download-grid {
+            margin-top: 16px;
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .download-card {
+            border-radius: 14px;
+            border: 1px solid var(--border);
+            background: linear-gradient(180deg, #ffffff 0%, #f7fbf8 100%);
+            padding: 14px;
+        }
+
+        .download-card h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .download-card a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 7px;
+            padding: 8px 10px;
+            border-radius: 9px;
+            border: 1px solid #c4ddcf;
+            background: #fff;
+            color: var(--ink);
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .download-card a:hover {
+            border-color: var(--brand);
+            color: var(--brand-deep);
+        }
+
+        .steps {
+            margin-top: 14px;
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .step {
+            border: 1px dashed #b8d8c6;
+            background: #f9fdfb;
+            border-radius: 12px;
+            padding: 12px;
+        }
+
+        .step span {
+            display: inline-flex;
+            width: 24px;
+            height: 24px;
+            border-radius: 999px;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 700;
+            background: var(--brand);
+            color: #fff;
+            margin-bottom: 8px;
+        }
+
+        .step p {
+            margin: 0;
+            color: var(--ink-soft);
+            line-height: 1.55;
+            font-size: 15px;
+        }
+
+        .community-links {
+            margin-top: 12px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .community-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 9px 12px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--ink);
+            background: #fff;
+        }
+
+        .community-links a:hover {
+            border-color: var(--brand);
+            color: var(--brand-deep);
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            animation: rise 0.55s ease forwards;
+            animation-delay: var(--delay, 0s);
+        }
+
+        @keyframes rise {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 960px) {
+            .hero-stats,
+            .download-grid,
+            .steps {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-grid,
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <section class="home-hero reveal" style="--delay: 0s;">
+        <div class="hero-pill">Alternative Minecraft Launcher</div>
+        <h1 class="hero-title">Launch, organize and import Minecraft setups without the mess.</h1>
+        <p class="hero-lead">Keep every profile isolated, switch versions instantly, and pull modpacks from files or links in one clean workflow. Built for control, not confusion.</p>
+        <div class="hero-actions">
+            <a class="hero-btn hero-btn-primary" href="https://github.com/EliteClockman-ctrl/CharaZ-Launcher/releases/download/v1.0.0/charaz-launcher.msi" download="charaz-launcher.msi">Download Launcher</a>
+            <a class="hero-btn hero-btn-secondary" href="#import-web">Import From Web</a>
+        </div>
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <strong>Profiles stay isolated</strong>
+                <span>No broken global installs.</span>
+            </div>
+            <div class="hero-stat">
+                <strong>Fast modpack onboarding</strong>
+                <span>File or direct URL import.</span>
+            </div>
+            <div class="hero-stat">
+                <strong>Portable workflow</strong>
+                <span>Move setups between machines.</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="section-card reveal" style="--delay: 0.08s;">
+        <h2 class="section-title">Why users keep this launcher</h2>
+        <p class="section-lead">A focused launcher should make heavy Minecraft setups feel stable and predictable. These are the pieces that matter the most day to day.</p>
+        <div class="feature-grid">
+            <div class="feature">
+                <h3>Instance isolation</h3>
+                <p>Each instance has its own mods, saves, resource packs and Java arguments. Experiments stay separated from your main world.</p>
+            </div>
+            <div class="feature">
+                <h3>One-click diagnostics</h3>
+                <p>Readable, colorized logs and direct access to instance folders help you fix errors quickly when something crashes.</p>
+            </div>
+            <div class="feature">
+                <h3>Version control</h3>
+                <p>Run old and new Minecraft versions side by side and tune each profile independently without cross-profile conflicts.</p>
+            </div>
+            <div class="feature">
+                <h3>Flexible mod loaders</h3>
+                <p>Install Forge, Fabric, Quilt and other loaders with less manual setup and fewer mismatch mistakes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section-card reveal" style="--delay: 0.14s;">
+        <h2 class="section-title">Launcher preview</h2>
+        <p class="section-lead">Built for clarity: profile list on the left, quick actions on top, detailed management one click away.</p>
+        <div class="gallery-grid">
+            <div class="shot"><img src="/images/screenshots/main.png" alt="Main launcher window"></div>
+            <div class="shot"><img src="/images/screenshots/editmods.png" alt="Mods management"></div>
+            <div class="shot"><img src="/images/screenshots/version.png" alt="Version details"></div>
+            <div class="shot"><img src="/images/screenshots/settings.png" alt="Global settings"></div>
+        </div>
+    </section>
+
+    <section id="download" class="section-card reveal" style="--delay: 0.2s;">
+        <h2 class="section-title">Download & install</h2>
+        <p class="section-lead">Pick your operating system, extract to a clean folder, and run. Linux users may need Qt5 runtime packages installed.</p>
+        <div class="download-grid">
+            <div class="download-card">
+                <h3>Windows</h3>
+                <a href="https://github.com/EliteClockman-ctrl/CharaZ-Launcher/releases/download/v1.0.0/charaz-launcher.msi" download="charaz-launcher.msi">Download (32/64-bit)</a>
+            </div>
+            <div class="download-card">
+                <h3>macOS</h3>
+                <a href="https://github.com/EliteClockman-ctrl/CharaZ-Launcher/releases/download/v1.0.0/charaz-launcher.msi" download="charaz-launcher.msi">Download (64-bit)</a>
+            </div>
+            <div class="download-card">
+                <h3>Linux</h3>
+                <a href="https://github.com/EliteClockman-ctrl/CharaZ-Launcher/releases/download/v1.0.0/charaz-launcher.msi" download="charaz-launcher.msi">Debian/Ubuntu (.deb)</a>
+                <a href="https://github.com/CharaZ/charaz-pkgbuild">Arch Package Source</a>
+                <a href="https://github.com/EliteClockman-ctrl/CharaZ-Launcher/releases/download/v1.0.0/charaz-launcher.msi" download="charaz-launcher.msi">Binary Tarball (64-bit)</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="import-web" class="section-card reveal" style="--delay: 0.26s;">
+        <h2 class="section-title">Import from web flow</h2>
+        <p class="section-lead">The launcher now supports a direct web-import entry. Point users to your import page, then let them paste a URL or open archive links directly.</p>
+        <div class="steps">
+            <div class="step">
+                <span>1</span>
+                <p>User clicks <strong>Import from Web</strong> in launcher toolbar.</p>
+            </div>
+            <div class="step">
+                <span>2</span>
+                <p>Open your site and provide a direct package URL (`.zip` or `.mrpack`).</p>
+            </div>
+            <div class="step">
+                <span>3</span>
+                <p>Launcher fills import target and prepares the instance automatically.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-card reveal" style="--delay: 0.32s;">
+        <h2 class="section-title">Community & source</h2>
+        <p class="section-lead">Need help, want to report bugs, or contribute code? Use the channels below.</p>
+        <div class="community-links">
+            <a href="https://www.minecraft.net/en-us/community" target="_blank" rel="noopener">Community</a>
+            <a href="https://discord.gg/V44sJTFVCC" target="_blank" rel="noopener">Discord Server</a>
+            <a href="https://github.com/CharaZ/Launcher/" target="_blank" rel="noopener">Source Code</a>
+            <a href="https://www.patreon.com/charaz" target="_blank" rel="noopener">Patreon</a>
+            <a href="/rss.xml">News RSS</a>
+        </div>
+    </section>
+</article>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="uk-text-center"><p>&copy; 2013-2026 CharaZ Contributors</p></div>
+        
+        <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b3245a2e07be4e07bf3464819e1870cf"}'></script>
+        
+    </body>
+</html>
+

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8">
+    <title>0.6.3 - The Big Sync &middot; CharaZ Launcher</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#78ffc8">
+    <meta name="theme-color" content="#101a28">
+    <link rel="stylesheet" type="text/css" href="/assets/css/uikit.charaz.min.css">
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Droid+Sans">
+    <link rel="stylesheet" type="text/css" href="/assets/css/bxslider/jquery.bxslider.css">
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="/assets/js/uikit.min.js"></script>
+    <script src="/assets/js/bxslider/jquery.bxslider.min.js"></script>
+    <style>
+        iframe {
+            background-color: transparent;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+<div class="uk-navbar uk-navbar-attached">
+    <div class="uk-container uk-container-center uk-margin-top uk-margin-bottom">
+        <a href="/" class="uk-navbar-brand">
+            <img src="/images/infinity32.png" alt="CharaZ logo" class="uk-float-left">
+            <h1 class="top-bar uk-float-left uk-margin-top-remove uk-margin-bottom-remove uk-margin-left">CharaZ<small class="uk-h2 uk-margin-left">Manage Minecraft instances with ease</small></h1>
+        </a>
+    </div>
+</div>
+    <div class="uk-container uk-container-center uk-margin-top">
+        <div data-uk-grid-margin class="uk-grid">
+            <div class="uk-width-medium-1-4 uk-hidden-small">
+    <ul data-uk-scrollspy-nav="{closest:'li', smoothscroll:true}" class="uk-nav uk-nav-side">
+        <li class="uk-nav-header">Home</li>
+        <li><a href="/">Overview</a></li>
+        <li><a href="/#Features">Features</a></li>
+        <li><a href="/#Screenshots">Screenshots</a></li>
+        <li><a href="/#Download">Download &amp; Install</a></li>
+        <li><a href="/#Source">Source Code</a></li>
+        <li><a href="http://www.patreon.com/charaz">Support us on Patreon</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Discord server</a></li>
+        <li><a href="/#Branding">Brand guidelines</a></li>
+
+        <li class="uk-nav-header">Blog</li>
+        <li><a href="/posts.html">Recent posts</a></li>
+        <li style="list-style: none; display: inline">
+            <ul class="uk-nav-sub">
+                
+                    <li><a href="/posts/0-7-0-update.html">0.7.0 - The forever develop release</a></li>
+
+                
+                    <li><a href="/posts/index.html">Posts</a></li>
+
+                
+                    <li><a href="/posts/0-6-16-update.html">0.6.16 - The Modpack Apocalypse</a></li>
+
+                
+                    <li><a href="/posts/microsoft-migration.html">Migration to Microsoft account is required</a></li>
+
+                
+                    <li><a href="/posts/log4j-remote-execution.html">IMPORTANT MESSAGE - Security vulnerability in Minecraft</a></li>
+
+                
+            </ul>
+        </li>
+
+        <li class="uk-nav-header">External links</li>
+        <li><a href="https://github.com/CharaZ/Launcher/wiki/FAQ" target="_blank">FAQ on Github</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Voice/Chat on Discord</a></li>
+        <li><a href="https://github.com/CharaZ/Launcher/issues" target="_blank">Bug Tracker</a></li>
+        <li><a href="https://teamcity.charaz.org/?guest=1" target="_blank">CI Server</a></li>
+        <li><a href="https://www.reddit.com/r/CharaZ/" target="_blank">CharaZ subreddit</a></li>
+    </ul>
+</div>
+
+                <div class="uk-width-medium-3-4">
+                    
+
+        
+
+        <h2 class="heading-margin-top">0.6.3 - The Big Sync</h2>
+
+        <p class="uk-article-meta">Posted by peterix on Dec 26, 2018</p>
+
+        <div class="uk-margin-top">
+            <p>This is a release mostly aimed at getting all the small changes and fixes out of the door.</p>
+<h3 id="changelog">Changelog</h3>
+<h4 id="potentially-breaking-changes">Potentially breaking changes</h4>
+<ul>
+<li>
+<p>Local libraries are only loaded from inside the instances now.</p>
+<p>Before, CharaZ allowed loading local libraries from the main <code>libraries</code> folder.
+This in turn allowed existence of instances which could not be transported from one installation of CharaZ to another.</p>
+<p>GH-2475: A bug that allowed the launch to continue with missing local libraries has also been fixed.</p>
+<p>Effectively, you will get errors from launching such instances. You can fix the errors by copying the libraries to the locations indicated in the error log.</p>
+</li>
+</ul>
+<h4 id="new-or-changed-features">New or changed features</h4>
+<ul>
+<li>
+<p>FTB import now has support for third party modpack codes.</p>
+<p>Better late than never?</p>
+</li>
+<li>
+<p>Instance creation can now be interrupted / aborted.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2053">GH-2053</a>: You can now inspect and change the <code>servers.dat</code> file from CharaZ.</p>
+</li>
+<li>
+<p>CharaZ now uses the https protocol for many more network requests.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2352">GH-2352</a>: There is now a button to open the <code>.minecraft</code> folder inside the selected instance.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2232">GH-2232</a>: CharaZ can now use <code>.gif</code> icons (not animated).</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2101">GH-2101</a>: Instance renaming is now done inline, in the actual instance list.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2452">GH-2452</a>: When deleting a group, CharaZ asks for confirmation.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1552">GH-1552</a>: PermGen is no longer shown when it&rsquo;s not appropriate (java 8 and up).</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2144">GH-2144</a>: When changing versions of a component like Forge, the current version is marked with <code>(installed)</code>.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2374">GH-2374</a>: World list has been improved:</p>
+<ul>
+<li>Alternating line background colors have been added.</li>
+<li>The world game type is now shown in a column.</li>
+</ul>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2384">GH-2384</a>: When installing a mod, existing mod with the same file name will be replaced.</p>
+</li>
+<li>
+<p>The background cat sometimes wears a silly hat.</p>
+</li>
+</ul>
+<h4 id="bugfixes">Bugfixes</h4>
+<ul>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2252">GH-2252</a>: Fixed odd drag and drop behaviour on Windows</p>
+<p>Drag and drop of URLs from a browser locked up the browser. This needs further fixes on macOS.</p>
+</li>
+<li>
+<p>Instance naming fixes:</p>
+<ul>
+<li><a href="https://github.com/CharaZ/Launcher/issues/2355">GH-2355</a>: Whitespace prefix or suffix is no longer allowed.</li>
+<li><a href="https://github.com/CharaZ/Launcher/issues/2238">GH-2238</a>: Newlines in instance names are no longer allowed either.</li>
+</ul>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2412">GH-2412</a>: CharaZ no longer leaves behind zombie processes after launch on linux.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2382">GH-2382</a>: Version filter for the forge/liteloader version lists was not matching the whole version name.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2488">GH-2488</a>: More issues with broken relative URL redirection in Qt have been fixed.</p>
+</li>
+<li>
+<p>Some memory leaks of downloaded data have been fixed.</p>
+</li>
+<li>
+<p>CharaZ now handles instance groups and instance group saving better.</p>
+<p>Long deleted groups no longer persist in the group list.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2467">GH-2467</a>: Broken (and nonsensical) sorting indicators have been removed from the versions page header.</p>
+</li>
+</ul>
+
+        </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="uk-text-center"><p>&copy; 2013-2026 CharaZ Contributors</p></div>
+        
+        <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b3245a2e07be4e07bf3464819e1870cf"}'></script>
+        
+    </body>
+</html>
+

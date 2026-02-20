@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8">
+    <title>CharaZ Status Update &middot; CharaZ Launcher</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#78ffc8">
+    <meta name="theme-color" content="#101a28">
+    <link rel="stylesheet" type="text/css" href="/assets/css/uikit.charaz.min.css">
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Droid+Sans">
+    <link rel="stylesheet" type="text/css" href="/assets/css/bxslider/jquery.bxslider.css">
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="/assets/js/uikit.min.js"></script>
+    <script src="/assets/js/bxslider/jquery.bxslider.min.js"></script>
+    <style>
+        iframe {
+            background-color: transparent;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+<div class="uk-navbar uk-navbar-attached">
+    <div class="uk-container uk-container-center uk-margin-top uk-margin-bottom">
+        <a href="/" class="uk-navbar-brand">
+            <img src="/images/infinity32.png" alt="CharaZ logo" class="uk-float-left">
+            <h1 class="top-bar uk-float-left uk-margin-top-remove uk-margin-bottom-remove uk-margin-left">CharaZ<small class="uk-h2 uk-margin-left">Manage Minecraft instances with ease</small></h1>
+        </a>
+    </div>
+</div>
+    <div class="uk-container uk-container-center uk-margin-top">
+        <div data-uk-grid-margin class="uk-grid">
+            <div class="uk-width-medium-1-4 uk-hidden-small">
+    <ul data-uk-scrollspy-nav="{closest:'li', smoothscroll:true}" class="uk-nav uk-nav-side">
+        <li class="uk-nav-header">Home</li>
+        <li><a href="/">Overview</a></li>
+        <li><a href="/#Features">Features</a></li>
+        <li><a href="/#Screenshots">Screenshots</a></li>
+        <li><a href="/#Download">Download &amp; Install</a></li>
+        <li><a href="/#Source">Source Code</a></li>
+        <li><a href="http://www.patreon.com/charaz">Support us on Patreon</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Discord server</a></li>
+        <li><a href="/#Branding">Brand guidelines</a></li>
+
+        <li class="uk-nav-header">Blog</li>
+        <li><a href="/posts.html">Recent posts</a></li>
+        <li style="list-style: none; display: inline">
+            <ul class="uk-nav-sub">
+                
+                    <li><a href="/posts/0-7-0-update.html">0.7.0 - The forever develop release</a></li>
+
+                
+                    <li><a href="/posts/index.html">Posts</a></li>
+
+                
+                    <li><a href="/posts/0-6-16-update.html">0.6.16 - The Modpack Apocalypse</a></li>
+
+                
+                    <li><a href="/posts/microsoft-migration.html">Migration to Microsoft account is required</a></li>
+
+                
+                    <li><a href="/posts/log4j-remote-execution.html">IMPORTANT MESSAGE - Security vulnerability in Minecraft</a></li>
+
+                
+            </ul>
+        </li>
+
+        <li class="uk-nav-header">External links</li>
+        <li><a href="https://github.com/CharaZ/Launcher/wiki/FAQ" target="_blank">FAQ on Github</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Voice/Chat on Discord</a></li>
+        <li><a href="https://github.com/CharaZ/Launcher/issues" target="_blank">Bug Tracker</a></li>
+        <li><a href="https://teamcity.charaz.org/?guest=1" target="_blank">CI Server</a></li>
+        <li><a href="https://www.reddit.com/r/CharaZ/" target="_blank">CharaZ subreddit</a></li>
+    </ul>
+</div>
+
+                <div class="uk-width-medium-3-4">
+                    
+
+        
+
+        <h2 class="heading-margin-top">CharaZ Status Update</h2>
+
+        <p class="uk-article-meta">Posted by Drayshak on Oct 27, 2013</p>
+
+        <div class="uk-margin-top">
+            <p>I thought I&rsquo;d write a blog post discussing the current state of CharaZ, CharaZ 5 development progress, and the future.</p>
+<p>First, we have a new, dedicated website, and you&rsquo;re looking at it! The idea was to keep it clean, simple and functional, and I think we&rsquo;ve achieved that. Things might still change a bit but the framework is there for us to use.</p>
+<p>So who is &ldquo;us&rdquo;? <a href="https://twitter.com/peterixxx">peterix</a> and myself (<a href="https://twitter.com/drayshak">@Drayshak</a>) are pushing development of CharaZ 5 forward, I&rsquo;ve been working on the website, <a href="https://twitter.com/forkk13">Forkk</a> is helping with infrastructure, and there have been notable contributions to the project from <a href="https://twitter.com/TakSuyu">@TakSuyu</a>, <a href="https://twitter.com/Stiepen22">Kilobyte</a> and Orochimarufan. (If you think you&rsquo;ve made a contribution that I&rsquo;ve left out, tell me!).</p>
+<p>Development of CharaZ 5 is going well, and we publish &ldquo;test builds&rdquo; regularly. We&rsquo;re changing our build system so for now you can find them on our IRC channel (<a href="http://webchat.esper.net/?nick=&amp;channels=CharaZ">Esper/#CharaZ</a>), but eventually they&rsquo;ll be published on this website.</p>
+<p>The test builds have most of the core functionality implemented and should be fine for general use, but keep in mind that it might have some rough edges. Keep a copy of builds that work for you and report bugs (on IRC or using the <a href="http://charaz.myjetbrains.com/youtrack/issues">Issue Tracker</a>). You can follow most of our progress on IRC or by using the <a href="https://www.pivotaltracker.com/s/projects/869353">Dev Tracker</a>.</p>
+<p>If you find something broken (or missing) in CharaZ 5, chances are that we&rsquo;re working on it. The biggest omission right now is the lack of an updater, so be sure to check the download links for updated builds. We&rsquo;re working with Forkk to get a good build system going, the single links are just there so people can get access to builds as we make them. As of right now there are no OS X test builds because getting the build system set up for that is considerably more difficult than getting Windows and Linux working.</p>
+<p>Forkk&rsquo;s posted before on his blog about the reasons for the lengthy delay in getting CharaZ 5 out, the main one being that Mojang fundamentally changed the way that Minecraft is launched (for the better). We were becoming increasingly unhappy with wxWidgets so the big change made it a good time for a rewrite in Qt, and we&rsquo;re having much more success with it.</p>
+<p>That&rsquo;s everything I can think to talk about right now! If you like what we&rsquo;re doing throw us some love on Twitter, we&rsquo;ve been working hard on moving towards stable builds and a little love is always appreciated.</p>
+<p>Drayshak</p>
+
+        </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="uk-text-center"><p>&copy; 2013-2026 CharaZ Contributors</p></div>
+        
+        <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b3245a2e07be4e07bf3464819e1870cf"}'></script>
+        
+    </body>
+</html>
+

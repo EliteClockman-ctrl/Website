@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8">
+    <title>0.5.0 - Running multiple instances at the same time! &middot; CharaZ Launcher</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#78ffc8">
+    <meta name="theme-color" content="#101a28">
+    <link rel="stylesheet" type="text/css" href="/assets/css/uikit.charaz.min.css">
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Droid+Sans">
+    <link rel="stylesheet" type="text/css" href="/assets/css/bxslider/jquery.bxslider.css">
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="/assets/js/uikit.min.js"></script>
+    <script src="/assets/js/bxslider/jquery.bxslider.min.js"></script>
+    <style>
+        iframe {
+            background-color: transparent;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+<div class="uk-navbar uk-navbar-attached">
+    <div class="uk-container uk-container-center uk-margin-top uk-margin-bottom">
+        <a href="/" class="uk-navbar-brand">
+            <img src="/images/infinity32.png" alt="CharaZ logo" class="uk-float-left">
+            <h1 class="top-bar uk-float-left uk-margin-top-remove uk-margin-bottom-remove uk-margin-left">CharaZ<small class="uk-h2 uk-margin-left">Manage Minecraft instances with ease</small></h1>
+        </a>
+    </div>
+</div>
+    <div class="uk-container uk-container-center uk-margin-top">
+        <div data-uk-grid-margin class="uk-grid">
+            <div class="uk-width-medium-1-4 uk-hidden-small">
+    <ul data-uk-scrollspy-nav="{closest:'li', smoothscroll:true}" class="uk-nav uk-nav-side">
+        <li class="uk-nav-header">Home</li>
+        <li><a href="/">Overview</a></li>
+        <li><a href="/#Features">Features</a></li>
+        <li><a href="/#Screenshots">Screenshots</a></li>
+        <li><a href="/#Download">Download &amp; Install</a></li>
+        <li><a href="/#Source">Source Code</a></li>
+        <li><a href="http://www.patreon.com/charaz">Support us on Patreon</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Discord server</a></li>
+        <li><a href="/#Branding">Brand guidelines</a></li>
+
+        <li class="uk-nav-header">Blog</li>
+        <li><a href="/posts.html">Recent posts</a></li>
+        <li style="list-style: none; display: inline">
+            <ul class="uk-nav-sub">
+                
+                    <li><a href="/posts/0-7-0-update.html">0.7.0 - The forever develop release</a></li>
+
+                
+                    <li><a href="/posts/index.html">Posts</a></li>
+
+                
+                    <li><a href="/posts/0-6-16-update.html">0.6.16 - The Modpack Apocalypse</a></li>
+
+                
+                    <li><a href="/posts/microsoft-migration.html">Migration to Microsoft account is required</a></li>
+
+                
+                    <li><a href="/posts/log4j-remote-execution.html">IMPORTANT MESSAGE - Security vulnerability in Minecraft</a></li>
+
+                
+            </ul>
+        </li>
+
+        <li class="uk-nav-header">External links</li>
+        <li><a href="https://github.com/CharaZ/Launcher/wiki/FAQ" target="_blank">FAQ on Github</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Voice/Chat on Discord</a></li>
+        <li><a href="https://github.com/CharaZ/Launcher/issues" target="_blank">Bug Tracker</a></li>
+        <li><a href="https://teamcity.charaz.org/?guest=1" target="_blank">CI Server</a></li>
+        <li><a href="https://www.reddit.com/r/CharaZ/" target="_blank">CharaZ subreddit</a></li>
+    </ul>
+</div>
+
+                <div class="uk-width-medium-3-4">
+                    
+
+        
+
+        <h2 class="heading-margin-top">0.5.0 - Running multiple instances at the same time!</h2>
+
+        <p class="uk-article-meta">Posted by peterix on Jan 14, 2017</p>
+
+        <div class="uk-margin-top">
+            <p>There are many improvements in this release - the biggest one is the ability to run multiple instances simultaneously. There is also basic themeing support, a better first run experience and more bugfixes than you can shake a stick at.</p>
+<!-- raw HTML omitted -->
+<p>I&rsquo;ll let the changelog speak for itself and let you discover all the new features.</p>
+<h3 id="the-next-release">The next release</h3>
+<p>The focus of the next release will be modpacks and integration with modpack platforms.</p>
+<p>You can look forward to these:</p>
+<ul>
+<li>Forge and Liteloader will no longer be added to the instance as patch files, CharaZ will instead manage separate lists of component versions.</li>
+<li>Actual modpack support (this is the prerequisite for everything else).</li>
+<li>Treating the exported instances as modpacks.</li>
+<li>Inclusion of suggested Java settings (like the absolute minimum of memory needed to launch a modpack).</li>
+<li>Tracking of optional mods (both enabled and disabled by default).</li>
+<li>Tracking of server mods (both enabled and disabled by default).</li>
+<li>Full integration of Technic platform (and Solder).</li>
+<li>Downloading and installing of Curse modpacks.</li>
+<li>Ability to track arbitrary folders as instances or instancer lists.</li>
+<li>Possibly also integration with MCUpdater and AT Launcher.</li>
+</ul>
+<p>Not everything might end up in the same release though, and not necessarily in the same order. I&rsquo;d like to keep the releases small.</p>
+<p>All the existing suggestions are <a href="https://workflowy.com/s/2EyDMcp7CU">available on the CharaZ workflowy list</a>.</p>
+<p>The actual planning for the next release will happen on <a href="https://workflowy.com/s/E3Wo.yNRoPn2Wix">this list</a>.</p>
+<p><strong>If you want the project to continue and expand, please <a href="https://www.patreon.com/charaz">support it on Patreon</a>!</strong></p>
+<p><a href="https://twitter.com/peterixxx">@peterixxx</a></p>
+<h3 id="changelog">Changelog</h3>
+<h4 id="new-or-changed-features">New or changed features</h4>
+<ul>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/338">GH-338</a>, <a href="https://github.com/CharaZ/Launcher/issues/513">GH-513</a>, <a href="https://github.com/CharaZ/Launcher/issues/700">GH-700</a>: Edit instance dialog and Console window have been unified</p>
+<p>The resulting instance window can be closed or reopened at any point, it does not matter if the instance is running or not. The list of available pages in the instance window changes with instance state.</p>
+<p>Multiple instances can now run from the same CharaZ - It&rsquo;s even more <strong>multi</strong> now.</p>
+<p>On launch, the main window is kept open and running instances are marked with a badge. Opening the instance window is no longer the default action. Second activation of a running instance opens the instance window.</p>
+<p>CharaZ can be entirely closed, keeping Minecraft instances running. However, if you close CharaZ, play time tracking, logging and crash reporting will not work.</p>
+<p>Accounts which are in use are marked as such. If you plan to run multiple instances with multiple accounts, it is advisable to not set a default account to make it ask which one to use on launch.</p>
+</li>
+<li>
+<p>It is no longer possible to run multiple copies of CharaZ from a single folder</p>
+<p>This generally caused strange configuration and Mojang login issues because the running CharaZ copies did not know about each other.</p>
+<p>With the ability to launch multiple instances with different accounts, it is no longer needed.</p>
+<p>Trying to run a second copy will focus the existing window. If CharaZ was started without a main window, a new main window will be opened. If the second copy is launching an instance from the command line, it will launch in the first copy instead.</p>
+<p>This feature is also used for better checking of correct update completion (<a href="https://github.com/CharaZ/Launcher/issues/1726">GH-1726</a>). It should no longer be possible for CharaZ to end up in a state when it is unable to start - the old version checks that the new one can start and respond to liveness checks by writing a file.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/903">GH-903</a>: CharaZ now supports theming</p>
+<p>By default, it comes with a Dark, Bright, System (the old default) and Custom theme.</p>
+<p>The Custom theme can change all of the colors, change the Qt widget theme and style the whole UI with CSS rules.
+Files you can customize are created in <code>themes/custom/</code>. The CSS theming is similar to what TeamSpeak uses.</p>
+<p>Ultimately, this is a start, not a final solution. If you are interested in making custom themes and would like to shape the direction this takes in the future, ask on Discord. :)</p>
+</li>
+<li>
+<p>Translations have been overhauled</p>
+<p>You no longer need to restart CharaZ to change its active translation. CharaZ also asks which translation to use on the first start.</p>
+<p>There is a lot that has to be done with translations, but at least now it should be easier to work with them and use them.</p>
+</li>
+<li>
+<p>CharaZ now includes Google Analytics</p>
+<p>The purpose of this is to determine where to focus future effort. Generally, only basic technical information is collected:</p>
+<ul>
+<li>
+<p>OS name, version, and architecture</p>
+</li>
+<li>
+<p>Java version, architecture and memory settings</p>
+</li>
+<li>
+<p>CharaZ version</p>
+</li>
+<li>
+<p>System RAM size</p>
+<p>It does not activate until you agree with it. It may be expanded upon later, in which case you will be asked to agree again.</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Java selection on start has been replaced with a more robust solution</p>
+<p>You can select from the list as before, but also provide your own Java and set the basic memory sizes - Heap and PermGen (for java &lt; 8).</p>
+<p>It is checking the configuration and selected Java on the fly and provides more or less instant feedback.</p>
+</li>
+<li>
+<p>Java detection has been improved</p>
+<p>CharaZ will prefer looking for <code>javaw.exe</code> on Windows and now can scan most, if not all the usual Linux java paths.</p>
+</li>
+<li>
+<p>Java memory settings now allow running with less memory</p>
+<p>The minimum has been changed to 128 MB.</p>
+</li>
+<li>
+<p>There is now an initial setup wizard</p>
+<p>So far, it is used for selecting the translation to use, the analytics agreement and initial Java setup.</p>
+</li>
+<li>
+<p>Existing MCEdit integration has been replaced by the Worlds page in the Instance/Console window</p>
+<p>It supports renaming, copying, and deleting worlds, opening them in MCEdit and copying the world seed without the need to launch Minecraft.</p>
+<p>The Linux version of MCEdit is now also started from the shell script, fixing some compatibility issues.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/767">GH-767</a>: Minecraft skin upload</p>
+<p>The <code>Upload Skin</code> button is located on the Accounts page.</p>
+</li>
+<li>
+<p>It is now possible to turn off line wrapping in the Minecraft log</p>
+</li>
+<li>
+<p>Groups now have a proper context menu</p>
+<p>You can delete groups and create instances in them using the context menu. Just right click anywhere inside a group that&rsquo;s not an instance.</p>
+</li>
+<li>
+<p>Exporting of tracked FTB instances has been disabled</p>
+<p>It did not produce viable instances.</p>
+</li>
+<li>
+<p>Added support for Liteloader snapshots</p>
+<p>Requested many times, it&rsquo;s finally available.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1635">GH-1635</a>, <a href="https://github.com/CharaZ/Launcher/issues/1273">GH-1273</a>, <a href="https://github.com/CharaZ/Launcher/issues/589">GH-589</a>, <a href="https://github.com/CharaZ/Launcher/issues/842">GH-842</a>, <a href="https://github.com/CharaZ/Launcher/issues/901">GH-901</a>, <a href="https://github.com/CharaZ/Launcher/issues/1117">GH-1117</a>: Mod lists have been improved heavily</p>
+<ul>
+<li>There is filter bar to allow finding mods in large packs quickly.</li>
+<li>Extended selection is allowed (does not have to be continuous).</li>
+<li>You can enable and disable many mods at the same time.</li>
+<li>Sorting by clicking on the column headers is now possible.</li>
+<li>Mod lists have a column for when a mod was changed last time (or added using the mod list).</li>
+<li>You can open the <code>config</code> folder from the mods list now.</li>
+</ul>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/352">GH-352</a>: It is now possible to cancel an instance update.</p>
+</li>
+<li>
+<p>Instance launch button now has a drop-down arrow instead of click and hold.</p>
+<p>This should make launching with profilers more discoverable.</p>
+</li>
+<li>
+<p>When instances do not exit properly (crash), they get a badge</p>
+<p>This should make it easier to spot what crashed if you have multiple running.</p>
+</li>
+<li>
+<p>Instances can now contain libraries</p>
+<p>Any libraries stored in <code>$instanceroot/libraries/</code> will override the libraries from CharaZ&rsquo;s global folders, as long as they are marked <code>local</code> in the JSON patch.</p>
+<p>This should make installing library-based mods easier in the future, and allow to include them in modpacks.</p>
+</li>
+</ul>
+<h4 id="improvements">Improvements</h4>
+<ul>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1433">GH-1433</a>: The account selection dialog no longer shows e-mail addresses when no default account is selected.</p>
+<p>Instead, it shows Minecraft profile names.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1643">GH-1643</a>: The preferred language property is no longer being censored in logs.</p>
+<p>Because the values are often very short (<code>en</code> for example), it was simply not usable.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1521">GH-1521</a>: JSON editor now works when customized.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1560">GH-1560</a>: Leading whitespace is now removed from instance names on creation and renaming</p>
+<p>Leading and trailing spaces in names can confuse Windows Explorer and Java.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1586">GH-1586</a>: CharaZ now prints to command line on Windows, so you can review the command line options.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1699">GH-1699</a>: Linux builds no longer contain the XCB library</p>
+<p>This caused many compatibility issues on with certain Linux graphics drivers and prevented CharaZ from starting.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1731">GH-1731</a>: it was possible for the Screenshots page to show a list of all system drives.</p>
+<p>Trying to delete said system drives obviously lead to data loss. Additional checks have been added to prevent this from happening.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1670">GH-1670</a>: &ldquo;Instance update failed because: Too soon! Let the LWJGL list load :).&rdquo; has been fixed.</p>
+<p>This fixes launching of legacy (and legacy FTB) instances.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1778">GH-1778</a>: Jar modded Minecraft.jar location breaks mod assumptions</p>
+<p>Some ancient mods require the modded <code>Minecraft.jar</code> to be in <code>.minecraft/bin</code>, inside the instance. Now it is placed there.</p>
+</li>
+</ul>
+<h4 id="internals">Internals</h4>
+<ul>
+<li>
+<p>Full support for the current Mojang downloads JSON format.</p>
+<p>This includes checksum verification, when available.</p>
+</li>
+<li>
+<p>Minecraft logging has been overhauled</p>
+<p>The log now persists after the instance/console window is closed.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/575">GH-575</a>: Mod lists got a refactor</p>
+<p>The original issue is about adding sub-folder listings to mod lists. However, this is simply a refactor that separates the old Jar mod list from the less complex Loader mods. It allowed all of the mod list improvements to happen.</p>
+</li>
+<li>
+<p>The network code has been heavily reworked</p>
+<p>Most issues related to slow networks and failing downloads should be a thing of the past.
+This also includes post-download validation of the download - like using SHA1 checksums.</p>
+</li>
+<li>
+<p>Minecraft launching has been reworked</p>
+<p>It is now a lot of tiny reusable tasks that chain together.</p>
+<p>CharaZ now also has a separate launch method that works more like the Mojang launcher (not using a launcher part, but running Java directly).</p>
+</li>
+</ul>
+
+        </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="uk-text-center"><p>&copy; 2013-2026 CharaZ Contributors</p></div>
+        
+        <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b3245a2e07be4e07bf3464819e1870cf"}'></script>
+        
+    </body>
+</html>
+

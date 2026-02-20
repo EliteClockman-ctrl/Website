@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8">
+    <title>0.6.2 Released! &middot; CharaZ Launcher</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#78ffc8">
+    <meta name="theme-color" content="#101a28">
+    <link rel="stylesheet" type="text/css" href="/assets/css/uikit.charaz.min.css">
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Droid+Sans">
+    <link rel="stylesheet" type="text/css" href="/assets/css/bxslider/jquery.bxslider.css">
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="/assets/js/uikit.min.js"></script>
+    <script src="/assets/js/bxslider/jquery.bxslider.min.js"></script>
+    <style>
+        iframe {
+            background-color: transparent;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+<div class="uk-navbar uk-navbar-attached">
+    <div class="uk-container uk-container-center uk-margin-top uk-margin-bottom">
+        <a href="/" class="uk-navbar-brand">
+            <img src="/images/infinity32.png" alt="CharaZ logo" class="uk-float-left">
+            <h1 class="top-bar uk-float-left uk-margin-top-remove uk-margin-bottom-remove uk-margin-left">CharaZ<small class="uk-h2 uk-margin-left">Manage Minecraft instances with ease</small></h1>
+        </a>
+    </div>
+</div>
+    <div class="uk-container uk-container-center uk-margin-top">
+        <div data-uk-grid-margin class="uk-grid">
+            <div class="uk-width-medium-1-4 uk-hidden-small">
+    <ul data-uk-scrollspy-nav="{closest:'li', smoothscroll:true}" class="uk-nav uk-nav-side">
+        <li class="uk-nav-header">Home</li>
+        <li><a href="/">Overview</a></li>
+        <li><a href="/#Features">Features</a></li>
+        <li><a href="/#Screenshots">Screenshots</a></li>
+        <li><a href="/#Download">Download &amp; Install</a></li>
+        <li><a href="/#Source">Source Code</a></li>
+        <li><a href="http://www.patreon.com/charaz">Support us on Patreon</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Discord server</a></li>
+        <li><a href="/#Branding">Brand guidelines</a></li>
+
+        <li class="uk-nav-header">Blog</li>
+        <li><a href="/posts.html">Recent posts</a></li>
+        <li style="list-style: none; display: inline">
+            <ul class="uk-nav-sub">
+                
+                    <li><a href="/posts/0-7-0-update.html">0.7.0 - The forever develop release</a></li>
+
+                
+                    <li><a href="/posts/index.html">Posts</a></li>
+
+                
+                    <li><a href="/posts/0-6-16-update.html">0.6.16 - The Modpack Apocalypse</a></li>
+
+                
+                    <li><a href="/posts/microsoft-migration.html">Migration to Microsoft account is required</a></li>
+
+                
+                    <li><a href="/posts/log4j-remote-execution.html">IMPORTANT MESSAGE - Security vulnerability in Minecraft</a></li>
+
+                
+            </ul>
+        </li>
+
+        <li class="uk-nav-header">External links</li>
+        <li><a href="https://github.com/CharaZ/Launcher/wiki/FAQ" target="_blank">FAQ on Github</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Voice/Chat on Discord</a></li>
+        <li><a href="https://github.com/CharaZ/Launcher/issues" target="_blank">Bug Tracker</a></li>
+        <li><a href="https://teamcity.charaz.org/?guest=1" target="_blank">CI Server</a></li>
+        <li><a href="https://www.reddit.com/r/CharaZ/" target="_blank">CharaZ subreddit</a></li>
+    </ul>
+</div>
+
+                <div class="uk-width-medium-3-4">
+                    
+
+        
+
+        <h2 class="heading-margin-top">0.6.2 Released!</h2>
+
+        <p class="uk-article-meta">Posted by peterix on Apr 8, 2018</p>
+
+        <div class="uk-margin-top">
+            <p>This release contains some bugfixes, general UI polish and the beginnings of direct modpack platform integrations.</p>
+<h3 id="changelog">Changelog</h3>
+<h4 id="new-or-changed-features">New or changed features</h4>
+<ul>
+<li>
+<p>CharaZ now has FTB integration:</p>
+<ul>
+<li>Official and third-party modpacks work.</li>
+<li>Codes for private modpacks are not implemented yet.</li>
+</ul>
+</li>
+<li>
+<p>Version lists now show release dates where available.</p>
+</li>
+<li>
+<p>New instance dialog:</p>
+<ul>
+<li>It has been completely overhauled and now uses the same kind of paged dialog design as the rest of CharaZ.</li>
+<li>Vanilla version list now has a filter for version types.</li>
+<li>FTB integration gets a page here, along with zip import and vanilla.</li>
+<li>Technic integration is a definite possibility in the future.</li>
+<li>If there is a decent way to list Twitch modpacks, proper Twitch modpack integration is a possibility too.</li>
+<li>There still is no modpack updating. Much more work is needed for that.</li>
+</ul>
+</li>
+<li>
+<p>Other Logs page:</p>
+<ul>
+<li>Now has a search bar, just like the main log page.</li>
+<li><a href="https://github.com/CharaZ/Launcher/issues/604">GH-604</a>: Uses the same font settings as the main log.</li>
+</ul>
+</li>
+<li>
+<p>Icon selection dialog now has a button for opening the icons folder.</p>
+</li>
+<li>
+<p>CharaZ now has a shinier, updated logo.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2150">GH-2150</a>: Custom commands have been split from the java settings into a new page.</p>
+<p>The use of variables in custom commands is now better documented.
+The label shows that they need to be prefixed by <code>$</code>.</p>
+</li>
+<li>
+<p>Player name is no longer censored in logs.</p>
+</li>
+<li>
+<p>CharaZ now probes the system for the name of the linux distribution as part of analytics. This will be used to focus future packaging efforts.</p>
+</li>
+<li>
+<p>Secret cheat code has been added&hellip; What does it do?</p>
+</li>
+</ul>
+<h4 id="bugfixes">Bugfixes</h4>
+<ul>
+<li>
+<p>VisualVM integration now works when VisualVM is bundled inside the CharaZ folder (uses a relative path).</p>
+</li>
+<li>
+<p>When reinstalling a component, or changing a component version, the custom version is now removed first.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2134">GH-2134</a>: Fix multiple issues with the skin upload:</p>
+<ul>
+<li>When uploading a skin, the model selection now works correctly again.</li>
+<li>When the new skin file is specified using the <code>file://</code> URL scheme, it will now work correctly.</li>
+</ul>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2143">GH-2143</a>: Mojang services status display now reflects the current set of services.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2154">GH-2154</a>: CharaZ now ignores the <code>hidden</code> flag of instance folders and they should show up correctly.</p>
+</li>
+<li>
+<p>When migrating Legacy instances, custom <code>minecraft.jar</code> will be preserved.</p>
+</li>
+</ul>
+
+        </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="uk-text-center"><p>&copy; 2013-2026 CharaZ Contributors</p></div>
+        
+        <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b3245a2e07be4e07bf3464819e1870cf"}'></script>
+        
+    </body>
+</html>
+

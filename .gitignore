@@ -1,0 +1,12 @@
+/node_modules
+*~
+*.diff
+*.patch
+.DS_Store
+.project
+.settings
+/dist
+last_commit.html
+npm-debug.log
+.directory
+*.kdev4

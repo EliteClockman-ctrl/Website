@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8">
+    <title>0.6.13 - Microsoft account integration &middot; CharaZ Launcher</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#78ffc8">
+    <meta name="theme-color" content="#101a28">
+    <link rel="stylesheet" type="text/css" href="/assets/css/uikit.charaz.min.css">
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Droid+Sans">
+    <link rel="stylesheet" type="text/css" href="/assets/css/bxslider/jquery.bxslider.css">
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="/assets/js/uikit.min.js"></script>
+    <script src="/assets/js/bxslider/jquery.bxslider.min.js"></script>
+    <style>
+        iframe {
+            background-color: transparent;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+<div class="uk-navbar uk-navbar-attached">
+    <div class="uk-container uk-container-center uk-margin-top uk-margin-bottom">
+        <a href="/" class="uk-navbar-brand">
+            <img src="/images/infinity32.png" alt="CharaZ logo" class="uk-float-left">
+            <h1 class="top-bar uk-float-left uk-margin-top-remove uk-margin-bottom-remove uk-margin-left">CharaZ<small class="uk-h2 uk-margin-left">Manage Minecraft instances with ease</small></h1>
+        </a>
+    </div>
+</div>
+    <div class="uk-container uk-container-center uk-margin-top">
+        <div data-uk-grid-margin class="uk-grid">
+            <div class="uk-width-medium-1-4 uk-hidden-small">
+    <ul data-uk-scrollspy-nav="{closest:'li', smoothscroll:true}" class="uk-nav uk-nav-side">
+        <li class="uk-nav-header">Home</li>
+        <li><a href="/">Overview</a></li>
+        <li><a href="/#Features">Features</a></li>
+        <li><a href="/#Screenshots">Screenshots</a></li>
+        <li><a href="/#Download">Download &amp; Install</a></li>
+        <li><a href="/#Source">Source Code</a></li>
+        <li><a href="http://www.patreon.com/charaz">Support us on Patreon</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Discord server</a></li>
+        <li><a href="/#Branding">Brand guidelines</a></li>
+
+        <li class="uk-nav-header">Blog</li>
+        <li><a href="/posts.html">Recent posts</a></li>
+        <li style="list-style: none; display: inline">
+            <ul class="uk-nav-sub">
+                
+                    <li><a href="/posts/0-7-0-update.html">0.7.0 - The forever develop release</a></li>
+
+                
+                    <li><a href="/posts/index.html">Posts</a></li>
+
+                
+                    <li><a href="/posts/0-6-16-update.html">0.6.16 - The Modpack Apocalypse</a></li>
+
+                
+                    <li><a href="/posts/microsoft-migration.html">Migration to Microsoft account is required</a></li>
+
+                
+                    <li><a href="/posts/log4j-remote-execution.html">IMPORTANT MESSAGE - Security vulnerability in Minecraft</a></li>
+
+                
+            </ul>
+        </li>
+
+        <li class="uk-nav-header">External links</li>
+        <li><a href="https://github.com/CharaZ/Launcher/wiki/FAQ" target="_blank">FAQ on Github</a></li>
+        <li><a href="https://discord.gg/V44sJTFVCC" target="_blank">Voice/Chat on Discord</a></li>
+        <li><a href="https://github.com/CharaZ/Launcher/issues" target="_blank">Bug Tracker</a></li>
+        <li><a href="https://teamcity.charaz.org/?guest=1" target="_blank">CI Server</a></li>
+        <li><a href="https://www.reddit.com/r/CharaZ/" target="_blank">CharaZ subreddit</a></li>
+    </ul>
+</div>
+
+                <div class="uk-width-medium-3-4">
+                    
+
+        
+
+        <h2 class="heading-margin-top">0.6.13 - Microsoft account integration</h2>
+
+        <p class="uk-article-meta">Posted by peterix on Sep 9, 2021</p>
+
+        <div class="uk-margin-top">
+            <p>This release brings initial support for Microsoft accounts, along with a nice pile of modpack platform changes and improved Java runtime detection.</p>
+<p>What comes next:</p>
+<ul>
+<li>Bug fixes for Microsoft authentication (broken offline play, overzealous token refreshing, etc.).</li>
+<li>Fixes for the current issues with Forge 1.17.x and newer.</li>
+<li>Complete rework of Java runtime management. The game now requires different versions of the JRE and our current approach no longer works.</li>
+<li>Full debranding of the CharaZ codebase and removal of API keys.</li>
+</ul>
+<h3 id="microsoft-accounts">Microsoft accounts</h3>
+<p>This is the first release with Microsoft accounts in.</p>
+<p>Implementation is loosely based on documentation available from <a href="https://wiki.vg/Microsoft_Authentication_Scheme">wiki.vg</a> with some notable changes:</p>
+<ul>
+<li>
+<p>More complete implementation including getting and displaying GamerTags <a href="https://docs.microsoft.com/en-us/gaming/gdk/_content/gc/policies/pc/live-policies-pc#xr-046-display-name-and-gamerpic-">(see XR-046)</a>.</p>
+</li>
+<li>
+<p>Using the OAuth Device Flow instead of closely integrating with a browser engine.</p>
+<p>CharaZ asks you to open a Microsoft login web page and put in a code that lets CharaZ authenticate.</p>
+<p>This lets you authenticate on a completely separate device like your phone, leaving code we ship and the computer you may not even trust out of the picture.</p>
+</li>
+</ul>
+<p>As part of this, the skin fetching no longer uses a third party service and instead gets skins directly from Mojang.</p>
+<p>Capes can also be selected in CharaZ now. With how many people will now get one for migrating their accounts, it only makes sense.</p>
+<h3 id="macos-update">macOS update</h3>
+<p>Because of issues with the Microsoft accounts, we now have two builds on macOS:</p>
+<ul>
+<li>
+<p>The old build with Qt 5.6 that does not work with Microsoft accounts, but can run on macOS older than 10.13.</p>
+</li>
+<li>
+<p>A new build with Qt 5.15.2 that does work with Microsoft accounts, can use the new macOS dark theme and highlight colors, but requires at least macOS 10.13.</p>
+</li>
+</ul>
+<p>CharaZ will update to the 5.15.2 builds when it detects that this is possible. <strong>It may look like it is updating twice, just let it do its thing.</strong></p>
+<p>Similar approach got attempted on Windows, aiming to fix various display scaling and theming issues, but it ran into too many problems and will be attempted later, with more caution.</p>
+<h3 id="modpack-platforms">Modpack platforms</h3>
+<p>In general, the modpack platform pages have been made more consistent with each other (<a href="https://github.com/CharaZ/Launcher/issues/3118">GH-3118</a>, <a href="https://github.com/CharaZ/Launcher/issues/3720">GH-3720</a>, <a href="https://github.com/CharaZ/Launcher/issues/3731">GH-3731</a>).</p>
+<ul>
+<li>
+<p>FTB improvements:</p>
+<ul>
+<li>
+<p>Modpack file downloads are now checked with checksums and cached.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1949">GH-1949</a>: Allow Legacy FTB and FTB pack downloads to be aborted.</p>
+</li>
+</ul>
+</li>
+<li>
+<p>CurseForge improvements:</p>
+<ul>
+<li>
+<p>CurseForge modpack platform is now presented as CurseForge, not Twitch.</p>
+</li>
+<li>
+<p>UI has been updated to match other platforms</p>
+</li>
+<li>
+<p>Added sorting</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/3667">GH-3667</a>: Added version selection</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/3611">GH-3611</a>: Added ability to install beta versions</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/3633">GH-3633</a>: When a CurseForge pack is available for multiple Minecraft versions, we assume the latest one.</p>
+</li>
+</ul>
+</li>
+<li>
+<p>ATLauncher improvements:</p>
+<ul>
+<li>
+<p>Handling latest/custom/recommended mod loader versions.</p>
+</li>
+<li>
+<p>Fabric loader packs should now work.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/3764">GH-3764</a>: Only client mods are installed now for ATL packs.</p>
+</li>
+<li>
+<p>Improved error handling</p>
+</li>
+<li>
+<p>Optional mods are supported.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/1949">GH-1949</a>: Allow ATLauncher pack downloads to be aborted</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Fixed bugs in FTB platform search.</p>
+</li>
+</ul>
+<h3 id="other-changes">Other changes</h3>
+<ul>
+<li>
+<p>Forge installation is disabled on Minecraft 1.17+ because of incompatible/unresolved changes on the Forge side.</p>
+<p>We&rsquo;re going to aim for fixing it in time for 1.18. Thankfully, 1.17 is more of a in-between release, so go play some 1.16.x packs!</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2529">GH-2529</a>: On macOS, CharaZ will ask to move all the instance data to a new <code>Data</code> folder in order to fix long load times caused by macOS checking all files.</p>
+</li>
+<li>
+<p>Detection of a large amount of various Java runtime flavors have been added.</p>
+</li>
+<li>
+<p>It is now possible to join servers when starting an instance:</p>
+<ul>
+<li>
+<p>From command line via the <code>--launch</code> and <code>--server</code> arguments.</p>
+</li>
+<li>
+<p>Or by setting this up in the instance settings page.</p>
+</li>
+</ul>
+<p>This may not work correctly in some cases, because it is a rarely used feature and modders do not test with it.</p>
+</li>
+<li>
+<p>CharaZ now prints resolved IP addresses of Minecraft services into the game log for diagnostic purposes.</p>
+</li>
+<li>
+<p>Updated instance icons based on Minecraft textures.</p>
+</li>
+<li>
+<p>Forge <code>mods.toml</code> files are now used for displaying mods in the UI.</p>
+</li>
+<li>
+<p>Datapack button is now disabled when no world is selected.</p>
+</li>
+<li>
+<p>CharaZ warns about GLFW and OpenAL workarounds being enabled in the game log.</p>
+</li>
+<li>
+<p>Languages in the translations list are now sorted by their two/three letter key</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/3450">GH-3450</a>: Displaying and recording gameplay time is now optional and can be turned off.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/3930">GH-3930</a>: CharaZ can now track the gameplay time of the last session.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/3033">GH-3033</a>: The version pages of instances now have a filter bar.</p>
+</li>
+<li>
+<p><a href="https://github.com/CharaZ/Launcher/issues/2971">GH-2971</a>: UI descriptions of texture and resource packs no longer mention mods.</p>
+</li>
+<li>
+<p>Quick and dirty minimum Java runtime versions checks have been added. This needs to be expanded in the future.</p>
+</li>
+</ul>
+<h3 id="technical-changes">Technical changes</h3>
+<ul>
+<li>The codebase continues to move towards being debranded and harder to build as &lsquo;CharaZ&rsquo; for third parties.</li>
+</ul>
+
+        </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="uk-text-center"><p>&copy; 2013-2026 CharaZ Contributors</p></div>
+        
+        <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b3245a2e07be4e07bf3464819e1870cf"}'></script>
+        
+    </body>
+</html>
+

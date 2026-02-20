@@ -1,0 +1,12 @@
+baseURL = "https://charaz.org/"
+languageCode = "en-us"
+title = "CharaZ Launcher"
+theme = "charaz"
+uglyurls = true
+
+disableKinds= ["taxonomy","sitemap"]
+
+[outputFormats]
+[outputFormats.RSS]
+mediatype = "application/rss"
+baseName = "rss"

@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on CharaZ Launcher</title>
+    <link>http://localhost:1313/posts/index.html</link>
+    <description>Recent content in Posts on CharaZ Launcher</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 03 Feb 2023 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>0.7.0 - The forever develop release</title>
+      <link>http://localhost:1313/posts/0-7-0-update.html</link>
+      <pubDate>Fri, 03 Feb 2023 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-7-0-update.html</guid>
+      <description>&lt;p&gt;This is a nice big rollup release with all kinds of things that accumulated since the last release.&lt;/p&gt;&#xA;&lt;p&gt;With this, we are also abandoning the concept of stable releases. From now on, CharaZ will always use the &lt;code&gt;develop&lt;/code&gt; channel.&lt;/p&gt;&#xA;&lt;h3 id=&#34;some-selected-changes&#34;&gt;Some selected changes&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Remove concept of switching update channels&lt;/li&gt;&#xA;&lt;li&gt;Improve path parsing for modrinth packs&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/CharaZ/Launcher/issues/4978&#34;&gt;GH-4978&lt;/a&gt;: Add button to log back in when the account has expired&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/CharaZ/Launcher/issues/4964&#34;&gt;GH-4964&lt;/a&gt;: Load ShowGameTimeHours setting correctly on settings page&lt;/li&gt;&#xA;&lt;li&gt;Added a button to copy the MSA code&lt;/li&gt;&#xA;&lt;li&gt;Added a setting to display playtime in hours only&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/CharaZ/Launcher/issues/3516&#34;&gt;GH-3516&lt;/a&gt;: Display available versions for Solder packs&lt;/li&gt;&#xA;&lt;li&gt;Match CurseForge pack description format in Technic UI&lt;/li&gt;&#xA;&lt;li&gt;Include the modpack version in instance title&lt;/li&gt;&#xA;&lt;li&gt;Allow Technic pack API urls to be used in search&lt;/li&gt;&#xA;&lt;li&gt;Improve ATLauncher modpack platform UI&lt;/li&gt;&#xA;&lt;li&gt;Confirm screenshot upload&lt;/li&gt;&#xA;&lt;li&gt;Improve Modrinth description&amp;rsquo;s page rendering&lt;/li&gt;&#xA;&lt;li&gt;Log file extension of mods to clear ambiguity&lt;/li&gt;&#xA;&lt;li&gt;Shortcut creation has been added&lt;/li&gt;&#xA;&lt;li&gt;Added log upload confirmation&lt;/li&gt;&#xA;&lt;li&gt;Implement handling of client-overrides for Modrinth&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/CharaZ/Launcher/issues/4724&#34;&gt;GH-4724&lt;/a&gt;: Set suggested version for Modrinth packs when it is changed&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>0.6.16 - The Modpack Apocalypse</title>
+      <link>http://localhost:1313/posts/0-6-16-update.html</link>
+      <pubDate>Thu, 09 Jun 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-6-16-update.html</guid>
+      <description>&lt;p&gt;This brings some good and bad changes to modpack platforms, along with various fixes.&lt;/p&gt;&#xA;&lt;p&gt;We&amp;rsquo;ve added Modrinth as a directly supported modpack platform. It&amp;rsquo;s nice, and the list of packs available from it is slowly growing.&lt;/p&gt;&#xA;&lt;p&gt;We can no longer directly import FTB modpacks from the FTB platform. Instead, this has been replaced by import from the &lt;a href=&#34;https://www.feed-the-beast.com/app&#34;&gt;FTB App&lt;/a&gt;. You can get FTB modpacks through the FTB App and then import them into CharaZ using the &lt;code&gt;FTB App Import&lt;/code&gt; page in &lt;code&gt;Add Instance&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Migration to Microsoft account is required</title>
+      <link>http://localhost:1313/posts/microsoft-migration.html</link>
+      <pubDate>Sun, 06 Mar 2022 12:00:00 +0200</pubDate>
+      <guid>http://localhost:1313/posts/microsoft-migration.html</guid>
+      <description>&lt;p&gt;By now you&amp;rsquo;ve probably heard the news that Mojang is migrating everyone&amp;rsquo;s Minecraft accounts to Microsoft accounts. The date when Mojang accounts will stop working is around the corner now - it is the 10th of March, 4 days from now.&lt;/p&gt;&#xA;&lt;p&gt;You can read about it on the &lt;a href=&#34;https://www.minecraft.net/en-us/article/last-call-voluntarily-migrate-java-accounts&#34;&gt;Minecraft website&lt;/a&gt; and &lt;a href=&#34;https://www.minecraft.net/en-us/mojang-account-move&#34;&gt;this page&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;To go through the migration:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Go to &lt;a href=&#34;https://www.minecraft.net&#34;&gt;https://www.minecraft.net&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Log in with your Mojang account&lt;/li&gt;&#xA;&lt;li&gt;You should see something similar to this:&#xA;&lt;!-- raw HTML omitted --&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;Click the big green button and follow the instructions.&lt;/li&gt;&#xA;&lt;li&gt;If you are unsure about the process, you can also &lt;a href=&#34;https://help.minecraft.net/hc/en-us/sections/360011399911-Migration-for-Minecraft-Java-Edition&#34;&gt;read the FAQ&lt;/a&gt;.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Once you migrate your account, you can add the Microsoft account in CharaZ. It should replace the Mojang account.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IMPORTANT MESSAGE - Security vulnerability in Minecraft</title>
+      <link>http://localhost:1313/posts/log4j-remote-execution.html</link>
+      <pubDate>Fri, 10 Dec 2021 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/log4j-remote-execution.html</guid>
+      <description>&lt;p&gt;Hello, you may have seen all kinds of chaos and misunderstanding related to a &lt;a href=&#34;https://nvd.nist.gov/vuln/detail/CVE-2021-44228&#34;&gt;security bug in log4j&lt;/a&gt; that can allow attackers to run code on your machine.&lt;/p&gt;&#xA;&lt;p&gt;All versions of the game that use an unpatched or old version of the &lt;em&gt;log4j&lt;/em&gt; library are susceptible to attacks - if you are running a server, or are connecting to one.&lt;/p&gt;&#xA;&lt;p&gt;Single player should be safe.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;strong&gt;NOTE: log4j has been further updated to 2.16.0.&lt;/strong&gt;&lt;br&gt;&#xA;Do not be alarmed by the change from 2.15.0.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.6.14 - Microsoft account refinement, Forge 1.17&#43; and other fixes</title>
+      <link>http://localhost:1313/posts/0-6-14-update.html</link>
+      <pubDate>Wed, 08 Dec 2021 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-6-14-update.html</guid>
+      <description>&lt;p&gt;This further refines Microsoft account support, along with small fixes related to modpack platforms and Java runtime detection.&lt;/p&gt;&#xA;&lt;p&gt;It&amp;rsquo;s also been 10 years since the first release of CharaZ. All background cats are now ready to party!&lt;/p&gt;&#xA;&lt;!-- raw HTML omitted --&gt;&#xA;&lt;p&gt;What comes next, in no particular order:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Complete rework of Java runtime management. With the release of 1.18, the game now requires even more different versions of the JRE, and a solution is required.&lt;/li&gt;&#xA;&lt;li&gt;Switch release model from distinct development and stable builds to a stream of builds with some of them promoted to stable.&lt;/li&gt;&#xA;&lt;li&gt;Overhauling theming in general, ideally with a repository of themes &lt;a href=&#34;https://www.myteamspeak.com/&#34;&gt;like teamspeak has&lt;/a&gt;.&lt;/li&gt;&#xA;&lt;li&gt;Deconstructing Forge installers and replacing them with something that doesn&amp;rsquo;t randomly break and we can host ourselves.&lt;/li&gt;&#xA;&lt;li&gt;Investigation into gathering and providing mod metadata for all mods.&lt;/li&gt;&#xA;&lt;li&gt;Fixing skins in old releases, and telemetry blocking.&lt;/li&gt;&#xA;&lt;li&gt;&amp;hellip; and others.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;forge&#34;&gt;Forge&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Forge for 1.17.x and 1.18 has been enabled.&#xA;It&amp;rsquo;s still messy on the inside, which is something to address in the future.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;microsoft-accounts&#34;&gt;Microsoft accounts&lt;/h3&gt;&#xA;&lt;p&gt;The account system now refreshes accounts in the background while the application is running.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.6.13 - Microsoft account integration</title>
+      <link>http://localhost:1313/posts/0-6-13-update.html</link>
+      <pubDate>Thu, 09 Sep 2021 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-6-13-update.html</guid>
+      <description>&lt;p&gt;This release brings initial support for Microsoft accounts, along with a nice pile of modpack platform changes and improved Java runtime detection.&lt;/p&gt;&#xA;&lt;p&gt;What comes next:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Bug fixes for Microsoft authentication (broken offline play, overzealous token refreshing, etc.).&lt;/li&gt;&#xA;&lt;li&gt;Fixes for the current issues with Forge 1.17.x and newer.&lt;/li&gt;&#xA;&lt;li&gt;Complete rework of Java runtime management. The game now requires different versions of the JRE and our current approach no longer works.&lt;/li&gt;&#xA;&lt;li&gt;Full debranding of the CharaZ codebase and removal of API keys.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;microsoft-accounts&#34;&gt;Microsoft accounts&lt;/h3&gt;&#xA;&lt;p&gt;This is the first release with Microsoft accounts in.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.6.12 - Spring cleaning and modpack platforms</title>
+      <link>http://localhost:1313/posts/0-6-12-update.html</link>
+      <pubDate>Sun, 21 Mar 2021 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-6-12-update.html</guid>
+      <description>&lt;p&gt;After roughly one year of maintenance and development work by various contributors, we&amp;rsquo;re just calling it a good time to release.&lt;/p&gt;&#xA;&lt;p&gt;What got added since the last time? Quite a bit! But in general, this is more of a spring cleaning before the major changes that we need to make come in.&lt;/p&gt;&#xA;&lt;p&gt;What comes next after this:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Rework of the account system to add support for Microsoft accounts&lt;/li&gt;&#xA;&lt;li&gt;Rework of the Mojang accounts to allow them to co-exist with Microsoft accounts&lt;/li&gt;&#xA;&lt;li&gt;General fixes to dealing with account state and skins &amp;ndash; currently, we use a third party service to fetch skins and we only do it on application start.&lt;/li&gt;&#xA;&lt;li&gt;Complete rework of Java runtime management. The game will soon require different versions of the JRE and our approach will no longer work in that environment.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;We&amp;rsquo;ll probably call it 0.7 once all these are in place.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>About Microsoft accounts</title>
+      <link>http://localhost:1313/posts/microsoft-accounts.html</link>
+      <pubDate>Sat, 24 Oct 2020 00:22:00 +0200</pubDate>
+      <guid>http://localhost:1313/posts/microsoft-accounts.html</guid>
+      <description>&lt;p&gt;By now you&amp;rsquo;ve probably heard the news that Mojang will be migrating everyone&amp;rsquo;s Minecraft accounts to Microsoft accounts. If you haven&amp;rsquo;t, please &lt;a href=&#34;https://www.minecraft.net/en-us/article/java-edition-moving-house&#34;&gt;read their announcement here&lt;/a&gt;, and then come back to read this article.&lt;/p&gt;&#xA;&lt;p&gt;With this new change, the game&amp;rsquo;s login system will change significantly, and a lot of people are understandably concerned about what this means for the future of CharaZ, so we are making this post to hopefully put your minds at ease.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.6.7 - UI fixes and important metadata news - update required!</title>
+      <link>http://localhost:1313/posts/0-6-7-metadata-changes.html</link>
+      <pubDate>Sun, 04 Aug 2019 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-6-7-metadata-changes.html</guid>
+      <description>&lt;p&gt;The previous release introduced some extra buttons that made the instance window way too big for some displays. This release is aimed at fixing that, along with other UI and performance improvements.&lt;/p&gt;&#xA;&lt;p&gt;There are some accessibility fixes thrown in too.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;But along with those, we are also disabling the metadata server that older versions of CharaZ depend on&lt;/strong&gt;. &lt;strong&gt;This means that older versions will not work.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;This is a much needed change, because the encryption on that domain (v1.meta.charaz.org) costs extra $30 every month for no good reason. The required files now all reside at meta.charaz.org instead.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.6.5 - translation UI and legacy sound fixes</title>
+      <link>http://localhost:1313/posts/0-6-5-update.html</link>
+      <pubDate>Wed, 20 Feb 2019 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-6-5-update.html</guid>
+      <description>&lt;p&gt;Finalizing the translation workflow improvements and adding fixes for sounds missing in old game versions.&lt;/p&gt;&#xA;&lt;h3 id=&#34;new-or-changed-features&#34;&gt;New or changed features&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;UI for the language settings has been unified across the application&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;GH-2209: Sounds in old (pre-1.6) versions should now work again&lt;/p&gt;&#xA;&lt;p&gt;The launcher now downloads the correct assets and reconstructs the &lt;code&gt;resources&lt;/code&gt; folder inside instances. This mirrors the same fix implemented in vanilla.&lt;/p&gt;&#xA;&lt;p&gt;Also, a minor issue with the reconstruction being done twice per launch has been fixed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.6.4 - better translation workflow and new FTB API location</title>
+      <link>http://localhost:1313/posts/0-6-4-update.html</link>
+      <pubDate>Sun, 06 Jan 2019 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-6-4-update.html</guid>
+      <description>&lt;p&gt;This is a release mostly aimed at getting all the small changes and fixes out of the door.&lt;/p&gt;&#xA;&lt;h3 id=&#34;changelog&#34;&gt;Changelog&lt;/h3&gt;&#xA;&lt;h4 id=&#34;new-or-changed-features&#34;&gt;New or changed features&lt;/h4&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;FTB API location has changed&lt;/p&gt;&#xA;&lt;p&gt;CharaZ now uses the new location and should keep working.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Translations have been overhauled, again&lt;/p&gt;&#xA;&lt;p&gt;It is now possible to put the translation source &lt;code&gt;.po&lt;/code&gt; files into the &lt;code&gt;translations&lt;/code&gt; folder and see changes in CharaZ immediately.&lt;/p&gt;&#xA;&lt;p&gt;The new translation workflow is like this:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.6.3 - The Big Sync</title>
+      <link>http://localhost:1313/posts/0-6-3-update.html</link>
+      <pubDate>Wed, 26 Dec 2018 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-6-3-update.html</guid>
+      <description>&lt;p&gt;This is a release mostly aimed at getting all the small changes and fixes out of the door.&lt;/p&gt;&#xA;&lt;h3 id=&#34;changelog&#34;&gt;Changelog&lt;/h3&gt;&#xA;&lt;h4 id=&#34;potentially-breaking-changes&#34;&gt;Potentially breaking changes&lt;/h4&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Local libraries are only loaded from inside the instances now.&lt;/p&gt;&#xA;&lt;p&gt;Before, CharaZ allowed loading local libraries from the main &lt;code&gt;libraries&lt;/code&gt; folder.&#xA;This in turn allowed existence of instances which could not be transported from one installation of CharaZ to another.&lt;/p&gt;&#xA;&lt;p&gt;GH-2475: A bug that allowed the launch to continue with missing local libraries has also been fixed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.6.2 Released!</title>
+      <link>http://localhost:1313/posts/0-6-2-update.html</link>
+      <pubDate>Sun, 08 Apr 2018 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-6-2-update.html</guid>
+      <description>&lt;p&gt;This release contains some bugfixes, general UI polish and the beginnings of direct modpack platform integrations.&lt;/p&gt;&#xA;&lt;h3 id=&#34;changelog&#34;&gt;Changelog&lt;/h3&gt;&#xA;&lt;h4 id=&#34;new-or-changed-features&#34;&gt;New or changed features&lt;/h4&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;CharaZ now has FTB integration:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Official and third-party modpacks work.&lt;/li&gt;&#xA;&lt;li&gt;Codes for private modpacks are not implemented yet.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Version lists now show release dates where available.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;New instance dialog:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;It has been completely overhauled and now uses the same kind of paged dialog design as the rest of CharaZ.&lt;/li&gt;&#xA;&lt;li&gt;Vanilla version list now has a filter for version types.&lt;/li&gt;&#xA;&lt;li&gt;FTB integration gets a page here, along with zip import and vanilla.&lt;/li&gt;&#xA;&lt;li&gt;Technic integration is a definite possibility in the future.&lt;/li&gt;&#xA;&lt;li&gt;If there is a decent way to list Twitch modpacks, proper Twitch modpack integration is a possibility too.&lt;/li&gt;&#xA;&lt;li&gt;There still is no modpack updating. Much more work is needed for that.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Other Logs page:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.6.1 Released!</title>
+      <link>http://localhost:1313/posts/0-6-1-update.html</link>
+      <pubDate>Mon, 29 Jan 2018 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-6-1-update.html</guid>
+      <description>&lt;p&gt;This is a small bugfix update for some of the problems found since 0.6.0.&lt;/p&gt;&#xA;&lt;h3 id=&#34;changelog&#34;&gt;Changelog&lt;/h3&gt;&#xA;&lt;h4 id=&#34;new-or-changed-features&#34;&gt;New or changed features&lt;/h4&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/CharaZ/Launcher/issues/2087&#34;&gt;GH-2087&lt;/a&gt;: The version page now has a button that will download all the necessary files without launching the game.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h4 id=&#34;bugfixes&#34;&gt;Bugfixes&lt;/h4&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Several issues related to bad URLs returned by the Curse servers have been fixed.&lt;/p&gt;&#xA;&lt;p&gt;The Curse platform does not use valid URLs according to &lt;a href=&#34;https://tools.ietf.org/html/rfc3986#section-2&#34;&gt;RFC 3986, section 2&lt;/a&gt; by including spaces and UTF-8 characters without percent encoding them.&#xA;CharaZ has been improved to handle these invalid URLs and report errors in case other invalid URLs are encountered.&#xA;This affected pretty much all modpack imports. You may want to reimport them if you were affected by this.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.6.0 Released!</title>
+      <link>http://localhost:1313/posts/0-6-update.html</link>
+      <pubDate>Sun, 31 Dec 2017 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-6-update.html</guid>
+      <description>&lt;p&gt;Well, this took a while.&lt;/p&gt;&#xA;&lt;p&gt;I&amp;rsquo;ll just let the changelog speak for itself.&lt;/p&gt;&#xA;&lt;p&gt;When it comes to the future of CharaZ, it is practically set in stone for the next few months. Minecraft 1.13 is coming, along with some big change in Forge and modding in general. For that, CharaZ will have to adapt.&lt;/p&gt;&#xA;&lt;p&gt;Part of that will be documenting the current instance and metadata formats, further streamlining of those formats and then improvements necessary to fully support anything and everything that comes along.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Introducing the Archive</title>
+      <link>http://localhost:1313/posts/announcing-mcarch.html</link>
+      <pubDate>Fri, 24 Mar 2017 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/announcing-mcarch.html</guid>
+      <description>&lt;p&gt;Today we&amp;rsquo;re announcing the Minecraft Archive project, a project which aims to&#xA;make it easier to track down mods for old versions of Minecraft. We&amp;rsquo;ll be doing&#xA;this by providing a website which agregates links to the official downloads for&#xA;mods which are still available from their official sources. For mods which are&#xA;no longer available, we will provide our own download links.&lt;/p&gt;&#xA;&lt;!-- raw HTML omitted --&gt;&#xA;&lt;p&gt;The site currently has only a few mods, but we&amp;rsquo;ll be adding more soon.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.5.1 - Bugfixes.</title>
+      <link>http://localhost:1313/posts/0-5-1-update.html</link>
+      <pubDate>Sun, 12 Feb 2017 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-5-1-update.html</guid>
+      <description>&lt;p&gt;This release is mainly bugfixes for some of the issues found in 0.5.0.&lt;/p&gt;&#xA;&lt;h3 id=&#34;changelog&#34;&gt;Changelog&lt;/h3&gt;&#xA;&lt;h4 id=&#34;improvements&#34;&gt;Improvements&lt;/h4&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Log uploads now use HTTPS because the &lt;a href=&#34;https://paste.ee&#34;&gt;paste.ee&lt;/a&gt; site is switching to HTTPS only.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Console now has the line limit and overflow settings properly set when hidden.&lt;/p&gt;&#xA;&lt;p&gt;Before, if you didn&amp;rsquo;t have the console set to show up on launch, it would have some low default values set.&#xA;This meant that you wouldn&amp;rsquo;t get enough of the log when the game crashed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.5.0 - Running multiple instances at the same time!</title>
+      <link>http://localhost:1313/posts/0-5-0-update.html</link>
+      <pubDate>Sat, 14 Jan 2017 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-5-0-update.html</guid>
+      <description>&lt;p&gt;There are many improvements in this release - the biggest one is the ability to run multiple instances simultaneously. There is also basic themeing support, a better first run experience and more bugfixes than you can shake a stick at.&lt;/p&gt;&#xA;&lt;!-- raw HTML omitted --&gt;&#xA;&lt;p&gt;I&amp;rsquo;ll let the changelog speak for itself and let you discover all the new features.&lt;/p&gt;&#xA;&lt;h3 id=&#34;the-next-release&#34;&gt;The next release&lt;/h3&gt;&#xA;&lt;p&gt;The focus of the next release will be modpacks and integration with modpack platforms.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.4.11 - OSX 10.7 fix and workaround for Minecraft 1.9 compatibility</title>
+      <link>http://localhost:1313/posts/0-4-11-update.html</link>
+      <pubDate>Sun, 28 Feb 2016 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-4-11-update.html</guid>
+      <description>&lt;p&gt;This release contains mainly a workaround for Minecraft 1.9 support and returned support for OSX 10.7.&lt;/p&gt;&#xA;&lt;h3 id=&#34;changelog&#34;&gt;Changelog&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;GH-1410: CharaZ crashes on launch on OSX 10.7&lt;/p&gt;&#xA;&lt;p&gt;CharaZ didn&amp;rsquo;t work on OSX 10.7 because of an oversight in build server setup. This has been fixed.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;GH-1453: Minecraft 1.9 snapshots didn&amp;rsquo;t download and launch properly&lt;/p&gt;&#xA;&lt;p&gt;This has been causes by a change on Mojang servers - the data is now stored in a different location and the files describing the releases have a different format. The required changes on CharaZ side aren&amp;rsquo;t complete yet, but it&amp;rsquo;s enough to get snapshots working.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.4.10 - Another wifi fix</title>
+      <link>http://localhost:1313/posts/0-4-10-update.html</link>
+      <pubDate>Fri, 22 Jan 2016 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-4-10-update.html</guid>
+      <description>&lt;p&gt;0.4.9 ran into an another issue with network connections, the recently added bearer plugins causing huge network lag.&lt;/p&gt;&#xA;&lt;h3 id=&#34;changelog&#34;&gt;Changelog&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;GH-1422: Huge ping spikes while using CharaZ&lt;/p&gt;&#xA;&lt;p&gt;Another day, another fix. The bearer plugins added in 0.4.9 didn&amp;rsquo;t really help and we ran into more bugs.&lt;/p&gt;&#xA;&lt;p&gt;This time, the presence of the network bearer plugins caused a lot of network lag for people on wifi connections.&lt;/p&gt;&#xA;&lt;p&gt;Because this wasn&amp;rsquo;t a problem on the previous version of Qt CharaZ used (5.4.2), I ended up reverting to that. This is a temporary solution until the Qt framework can be rebuilt and retested for every platform without this broken feature.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.4.9 - the Windows wifi fix.</title>
+      <link>http://localhost:1313/posts/0-4-9-update.html</link>
+      <pubDate>Wed, 20 Jan 2016 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-4-9-update.html</guid>
+      <description>&lt;p&gt;0.4.8 ran into an issue with network connections not being detected properly and this is a fix for that, along with a tiny log upload improvement.&lt;/p&gt;&#xA;&lt;h3 id=&#34;changelog&#34;&gt;Changelog&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;GH-1408: CharaZ 0.4.8 doesn&amp;rsquo;t work on wireless connections.&lt;/p&gt;&#xA;&lt;p&gt;This is especially the case on Windows. If you already updated to 0.4.8, you will need to do a manual update, or use a wired connection to do the update.&lt;/p&gt;&#xA;&lt;p&gt;The issue was caused by a change in the underlying framework (Qt), and CharaZ not including the network bearer plugins. This made it think that the connection is always down and not try to contact any servers because of that.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.4.8 - Worlds and more.</title>
+      <link>http://localhost:1313/posts/0-4-8-update.html</link>
+      <pubDate>Sun, 17 Jan 2016 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-4-8-update.html</guid>
+      <description>&lt;p&gt;This is a big update with some new features and a lot of fixed problems. We have moved to a new server and rebuilt the whole infrastructure.&lt;/p&gt;&#xA;&lt;p&gt;Aside from CharaZ changes, we now have a &lt;a href=&#34;https://www.reddit.com/r/CharaZ/&#34;&gt;CharaZ subreddit&lt;/a&gt; and a &lt;a href=&#34;https://discord.gg/0k2zsXGNHs0fE4Wm&#34;&gt;CharaZ discord voice/chat server&lt;/a&gt; you can join.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/CharaZ/Launcher/blob/2c2b960ab4842b527653ec6fb8081412d9b02bae/changelog.md&#34;&gt;The full changelog is available on github.&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;world-management&#34;&gt;World management&lt;/h3&gt;&#xA;&lt;p&gt;CharaZ can now manage Minecraft worlds in instances.&lt;/p&gt;&#xA;&lt;p&gt;You can:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Rename worlds.&lt;/li&gt;&#xA;&lt;li&gt;Copy worlds.&lt;/li&gt;&#xA;&lt;li&gt;Delete worlds.&lt;/li&gt;&#xA;&lt;li&gt;Import from folders and zip files, even if they include multiple worlds.&lt;/li&gt;&#xA;&lt;li&gt;Export individual worlds as zip files.&lt;/li&gt;&#xA;&lt;li&gt;Import and export also works using mouse drag&amp;amp;drop.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;time-tracking&#34;&gt;Time tracking&lt;/h3&gt;&#xA;&lt;p&gt;CharaZ will now track time you spent playing Minecraft for every instance.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.4.7 - What 0.4.6 should have been.</title>
+      <link>http://localhost:1313/posts/0-4-7-update.html</link>
+      <pubDate>Mon, 01 Jun 2015 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-4-7-update.html</guid>
+      <description>&lt;p&gt;This is mainly a bugfix release on top of 0.4.6 - with some minor features added.&lt;/p&gt;&#xA;&lt;p&gt;What&amp;rsquo;s new? Not much, really.&lt;/p&gt;&#xA;&lt;h3 id=&#34;icon-export-an-import&#34;&gt;Icon export an import&lt;/h3&gt;&#xA;&lt;p&gt;When exporting and importing instances, you&amp;rsquo;ll notice that if the icon you use for the instance is custom,&#xA;it will be exported too. If the user doesn&amp;rsquo;t select an icon during import, this icon will be used for the instance after import.&lt;/p&gt;&#xA;&lt;h3 id=&#34;ftb-related-crashes-should-be-gone&#34;&gt;FTB related crashes should be gone&lt;/h3&gt;&#xA;&lt;p&gt;0.4.6 had a crasher bug related to FTB tracking. This is now fixed. We are sorry for the inconvenience.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.4.6 - Bug fixes and improvements!</title>
+      <link>http://localhost:1313/posts/0-4-6-update.html</link>
+      <pubDate>Wed, 20 May 2015 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-4-6-update.html</guid>
+      <description>&lt;p&gt;After about half a year, a new stable release is (almost) ready. This one includes plenty of behind the scenes fixes and also some UI and usability improvements.&lt;/p&gt;&#xA;&lt;p&gt;Why almost? Apple forced my hand and made me release early by breaking secure connections on OSX. The remaining issues weren&amp;rsquo;t critical though, and I decided to push the release now, rather than leave the OSX users hanging.&lt;/p&gt;&#xA;&lt;p&gt;Stable releases should come in a more timely manner from now on.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.4.5 - Translations, Themes, and Technic</title>
+      <link>http://localhost:1313/posts/0-4-4-update.html</link>
+      <pubDate>Fri, 21 Nov 2014 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-4-4-update.html</guid>
+      <description>&lt;p&gt;Just a few days ago we released version 0.4.4 of CharaZ 5, today we&amp;rsquo;re already on 0.4.5! These two releases are mainly bug fix updates, but also contain a few new features, some of which are listed below.&lt;/p&gt;&#xA;&lt;p&gt;See &lt;a href=&#34;https://github.com/CharaZ/Launcher/blob/stable/changelog.md#045&#34;&gt;the changelog&lt;/a&gt; for a full list of changes.&lt;/p&gt;&#xA;&lt;h3 id=&#34;translations&#34;&gt;Translations&lt;/h3&gt;&#xA;&lt;p&gt;Thanks to &lt;a href=&#34;https://twitter.com/skylordelros&#34;&gt;robotbrain&lt;/a&gt;, translations are now handled separately. This means they get updated at runtime, without having to update the entire program. If you want to contribute, head over to &lt;a href=&#34;http://weblate.robotbrain.info&#34;&gt;our&#xA;instance of weblate&lt;/a&gt; and start translating! Feel free to poke us on IRC if you have any questions about how it works.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.4 out - Jar mods, UI changes, and more!</title>
+      <link>http://localhost:1313/posts/0-4-update.html</link>
+      <pubDate>Mon, 15 Sep 2014 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/0-4-update.html</guid>
+      <description>&lt;p&gt;We&amp;rsquo;ve just released CharaZ 5, version 0.4!&lt;/p&gt;&#xA;&lt;p&gt;This version brings many changes, including Jar mod support for 1.6+. &lt;a href=&#34;https://twitter.com/peterixxx&#34;&gt;@peterixxx&lt;/a&gt; started work on this feature a few months ago, but it quickly avalanched in to a bunch of new features, and eventually resulted in a reworked instance dialog (&lt;a href=&#34;https://i.imgur.com/QrUyNwO.png)&#34;&gt;https://i.imgur.com/QrUyNwO.png)&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;The new dialog combines several of the old ones (including Edit Mods, Settings and Screenshots), and you&amp;rsquo;ll see a modified version of it when running instances. There&amp;rsquo;s also a new &amp;ldquo;Other Logs&amp;rdquo; page, which gives you the ability to view and upload all log files relating to the current instance.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Introducing QuickMods - A better way to install mods</title>
+      <link>http://localhost:1313/posts/introducing-quickmods.html</link>
+      <pubDate>Fri, 25 Apr 2014 01:35:44 +0200</pubDate>
+      <guid>http://localhost:1313/posts/introducing-quickmods.html</guid>
+      <description>&lt;p&gt;Hello from the CharaZ development team! We have an exciting announcement today. For a while, one of our developers, Jan (&lt;a href=&#34;https://twitter.com/02JanDal&#34;&gt;@02JanDal&lt;/a&gt;), has been working on a system for easily downloading and installing mods. The system is called QuickMod, and today we&amp;rsquo;re excited to finally be able to show off an early proof of concept.&lt;/p&gt;&#xA;&lt;p&gt;Before you read further, please keep in mind that this is still in early development. It is quite buggy, but we&amp;rsquo;re working on smoothing it out. Everything here is subject to change and we &lt;strong&gt;do not have an ETA&lt;/strong&gt; for how long it will take to finish. It&amp;rsquo;s done when it&amp;rsquo;s done.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Support us on Patreon!</title>
+      <link>http://localhost:1313/posts/support-us-on-patreon.html</link>
+      <pubDate>Fri, 11 Apr 2014 02:48:10 +0200</pubDate>
+      <guid>http://localhost:1313/posts/support-us-on-patreon.html</guid>
+      <description>&lt;p&gt;We&amp;rsquo;ve created a &lt;a href=&#34;http://www.patreon.com/charaz&#34;&gt;Patreon account&lt;/a&gt; as a way to support CharaZ and its development team!&lt;/p&gt;&#xA;&lt;p&gt;Patreon is a fundraising service, designed to let fans of something contribute to the people who make it. You can pledge any monthly amount you want, for perks (such as having your name in the CharaZ credits section) and to support us and the project.&lt;/p&gt;&#xA;&lt;p&gt;If we get to $100 a month we&amp;rsquo;ll make this website totally advert free. Adverts suck but servers are expensive, and as such adverts have been a necessary evil (until now, with Patreon).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Heartbleed Vulnerability Update (fixed!)</title>
+      <link>http://localhost:1313/posts/heartbleed-vuln-update.html</link>
+      <pubDate>Wed, 09 Apr 2014 16:21:04 +0200</pubDate>
+      <guid>http://localhost:1313/posts/heartbleed-vuln-update.html</guid>
+      <description>&lt;p&gt;If you&amp;rsquo;ve used the Internet in the last couple of days, you&amp;rsquo;ve probably heard about the &lt;a href=&#34;http://heartbleed.com/&#34;&gt;Heartbleed&lt;/a&gt; vulnerability. To keep it short, there&amp;rsquo;s a vulnerability in a bunch of versions of OpenSSL that make it possible for servers or clients to make their counterparts expose system memory in 64kB blocks.&lt;/p&gt;&#xA;&lt;p&gt;CharaZ on Windows ships with a version that&amp;rsquo;s vulnerable. As far as we can tell, the only people that could use the exploit are servers that we connect to, which are Mojang and ourselves. We&amp;rsquo;re going to update A.S.A.P. and hope to get a build out with it tonight (US time).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Announcing CharaZ 6</title>
+      <link>http://localhost:1313/posts/charaz6.html</link>
+      <pubDate>Wed, 02 Apr 2014 02:12:56 +0200</pubDate>
+      <guid>http://localhost:1313/posts/charaz6.html</guid>
+      <description>&lt;p&gt;Today, I am happy to announce CharaZ 6, a new, reimagined version of CharaZ written in the &lt;strong&gt;best language ever&lt;/strong&gt;, Haskell. CharaZ 6 will be far more stable and faster than CharaZ 5, and will make your Minecraft launching experience much more enjoyable. Furthermore, we&amp;rsquo;ve decided that CharaZ&amp;rsquo;s scope shouldn&amp;rsquo;t be limited to simply launching Minecraft. That&amp;rsquo;s why we&amp;rsquo;ll be adding support for several more games to CharaZ, such as:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>0.3 - The big feature update.</title>
+      <link>http://localhost:1313/posts/0-3-update.html</link>
+      <pubDate>Sat, 29 Mar 2014 23:44:53 +0100</pubDate>
+      <guid>http://localhost:1313/posts/0-3-update.html</guid>
+      <description>&lt;p&gt;We&amp;rsquo;re happy to announce a new version with a bunch of new features and bugfixes - CharaZ 5 Version 0.3!&lt;/p&gt;&#xA;&lt;p&gt;Some of the changes include:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;An improved instance view,&lt;/li&gt;&#xA;&lt;li&gt;Overhauled 1.6+ loading,&lt;/li&gt;&#xA;&lt;li&gt;New patch based system for modifying instances,&lt;/li&gt;&#xA;&lt;li&gt;Better offline mode,&lt;/li&gt;&#xA;&lt;li&gt;Improved clarity in some of the dialogs (for example, it&amp;rsquo;s clear when there are no Forge versions available),&lt;/li&gt;&#xA;&lt;li&gt;Tooling support (including JProfiler, JVisualVM and MCEdit),&lt;/li&gt;&#xA;&lt;li&gt;Screenshot management and uploading,&lt;/li&gt;&#xA;&lt;li&gt;Fixed encoding of escape sequences (eg \t \n) in config files,&lt;/li&gt;&#xA;&lt;li&gt;Miscellaneous bugfixes,&lt;/li&gt;&#xA;&lt;li&gt;Full changelog available on &lt;a href=&#34;https://github.com/CharaZ/Launcher/blob/develop/changelog.yaml&#34;&gt;GitHub&lt;/a&gt;.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Many thanks to &lt;a href=&#34;https://twitter.com/peterixxx&#34;&gt;@peterixxx&lt;/a&gt;, &lt;a href=&#34;https://twitter.com/02JanDal&#34;&gt;@02JanDal&lt;/a&gt; and &lt;a href=&#34;https://twitter.com/skylordelros&#34;&gt;Robotbrain&lt;/a&gt; for implementing the vast majority of these changes - go give them &lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;!&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>First official CharaZ 5 release!</title>
+      <link>http://localhost:1313/posts/first-official-charaz5-release.html</link>
+      <pubDate>Sun, 05 Jan 2014 22:10:24 +0100</pubDate>
+      <guid>http://localhost:1313/posts/first-official-charaz5-release.html</guid>
+      <description>&lt;p&gt;We&amp;rsquo;re excited to announce that the first official CharaZ 5 release is now available on the &lt;a href=&#34;http://localhost:1313/&#34;&gt;homepage&lt;/a&gt;!&lt;/p&gt;&#xA;&lt;p&gt;Whilst the builds have been stable enough for general use for a while now, we know that having the &amp;ldquo;stable&amp;rdquo; label can be important for people&amp;rsquo;s peace of mind, especially around their beloved instances. There&amp;rsquo;s still a few things that we&amp;rsquo;d like to improve on and add, but we think that all of the core functionality is there. As always, you can track our progress using the &lt;a href=&#34;https://www.pivotaltracker.com/s/projects/869353&#34;&gt;tracker&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CharaZ Status Update</title>
+      <link>http://localhost:1313/posts/charaz-status-update.html</link>
+      <pubDate>Sun, 27 Oct 2013 10:40:30 +0100</pubDate>
+      <guid>http://localhost:1313/posts/charaz-status-update.html</guid>
+      <description>&lt;p&gt;I thought I&amp;rsquo;d write a blog post discussing the current state of CharaZ, CharaZ 5 development progress, and the future.&lt;/p&gt;&#xA;&lt;p&gt;First, we have a new, dedicated website, and you&amp;rsquo;re looking at it! The idea was to keep it clean, simple and functional, and I think we&amp;rsquo;ve achieved that. Things might still change a bit but the framework is there for us to use.&lt;/p&gt;&#xA;&lt;p&gt;So who is &amp;ldquo;us&amp;rdquo;? &lt;a href=&#34;https://twitter.com/peterixxx&#34;&gt;peterix&lt;/a&gt; and myself (&lt;a href=&#34;https://twitter.com/drayshak&#34;&gt;@Drayshak&lt;/a&gt;) are pushing development of CharaZ 5 forward, I&amp;rsquo;ve been working on the website, &lt;a href=&#34;https://twitter.com/forkk13&#34;&gt;Forkk&lt;/a&gt; is helping with infrastructure, and there have been notable contributions to the project from &lt;a href=&#34;https://twitter.com/TakSuyu&#34;&gt;@TakSuyu&lt;/a&gt;, &lt;a href=&#34;https://twitter.com/Stiepen22&#34;&gt;Kilobyte&lt;/a&gt; and Orochimarufan. (If you think you&amp;rsquo;ve made a contribution that I&amp;rsquo;ve left out, tell me!).&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
